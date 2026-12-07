@@ -4,8 +4,8 @@ catalogo/edades.csv,Códigos de edad,csv,293,2026-12-07,eurostat+ine+ocde+sanida
 catalogo/edades.json,Códigos de edad,json,35587,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.csv,"Fuentes, conjuntos y licencias",csv,28261,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.json,"Fuentes, conjuntos y licencias",json,34772,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.csv,Catálogo de indicadores,csv,143643,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.json,Catálogo de indicadores,json,161387,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.csv,Catálogo de indicadores,csv,143837,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.json,Catálogo de indicadores,json,161581,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/periodos.csv,Periodos de los datos publicados,csv,3138,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.csv,Códigos de sexo y su equivalencia en SDMX,csv,79,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.json,Códigos de sexo y su equivalencia en SDMX,json,34958,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
@@ -79,8 +79,8 @@ datos/indicadores/indice_envejecimiento_ine.csv,Índice de envejecimiento,csv,12
 datos/indicadores/indice_envejecimiento_ine.json,Índice de envejecimiento,json,201750,2026-12-07,ine,ine-cc-by-4.0
 datos/indicadores/medicos_ejercicio_1000_ocde.csv,Médicos en ejercicio,csv,857625,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/medicos_ejercicio_1000_ocde.json,Médicos en ejercicio,json,249931,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/medicos_familia_plazas_siap.csv,Plazas de medicina de familia en atención primaria,csv,89470,2026-12-07,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_familia_plazas_siap.json,Plazas de medicina de familia en atención primaria,json,78719,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_familia_plazas_siap.csv,Plazas de medicina de familia en atención primaria,csv,94398,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_familia_plazas_siap.json,Plazas de medicina de familia en atención primaria,json,83018,2026-12-07,sanidad,sanidad-aviso-legal
 datos/indicadores/medicos_generalistas_1000_ocde.csv,Médicos generalistas,csv,707408,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/medicos_generalistas_1000_ocde.json,Médicos generalistas,json,201140,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/medicos_primaria_1000_inclasns.csv,Médicos de atención primaria por 1.000 personas asignadas,csv,86271,2026-12-07,sanidad,sanidad-inclasns
@@ -105,8 +105,8 @@ datos/indicadores/mortalidad_prevenible_ocde.csv,Mortalidad prevenible,csv,17578
 datos/indicadores/mortalidad_prevenible_ocde.json,Mortalidad prevenible,json,488655,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/mortalidad_tratable_ocde.csv,Mortalidad tratable,csv,1751579,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/mortalidad_tratable_ocde.json,Mortalidad tratable,json,482335,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/personas_por_medico_familia_siap.csv,Personas asignadas por cada médico de familia,csv,91646,2026-12-07,sanidad,sanidad-aviso-legal
-datos/indicadores/personas_por_medico_familia_siap.json,Personas asignadas por cada médico de familia,json,81080,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/personas_por_medico_familia_siap.csv,Personas asignadas por cada médico de familia,csv,96662,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/personas_por_medico_familia_siap.json,Personas asignadas por cada médico de familia,json,85467,2026-12-07,sanidad,sanidad-aviso-legal
 datos/indicadores/pib_hab_ine.csv,PIB por habitante,csv,57310,2026-12-07,ine,ine-cc-by-4.0
 datos/indicadores/pib_hab_ine.json,PIB por habitante,json,94749,2026-12-07,ine,ine-cc-by-4.0
 datos/indicadores/poblacion_mayor_pct_ine.csv,Porcentaje de población de cierta edad o más,csv,990635,2026-12-07,ine,ine-cc-by-4.0
@@ -117,7 +117,7 @@ datos/indicadores/sin_atencion_por_lista_espera_eurostat.csv,Personas que se que
 datos/indicadores/sin_atencion_por_lista_espera_eurostat.json,Personas que se quedaron sin atención médica por lista de espera,json,23615,2026-12-07,eurostat,eurostat-reutilizacion
 datos/indicadores/vida_saludable_nacer_inclasns.csv,Años de vida saludable al nacer,csv,228329,2026-12-07,sanidad,sanidad-inclasns
 datos/indicadores/vida_saludable_nacer_inclasns.json,Años de vida saludable al nacer,json,227556,2026-12-07,sanidad,sanidad-inclasns
-datos/observaciones.csv,Observaciones publicadas,csv,6689330,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+datos/observaciones.csv,Observaciones publicadas,csv,6694258,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 territorios/ES-AN.json,Andalucía,json,73936,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 territorios/ES-AR.json,Aragón,json,73903,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 territorios/ES-AS.json,Principado de Asturias,json,73971,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
