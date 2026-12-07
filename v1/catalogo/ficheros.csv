@@ -1,5 +1,5 @@
 ruta,nombre,formato,bytes,fecha,fuente,licencia
-LEEME.txt,Léeme: cómo reutilizar estos ficheros,txt,2031,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+LEEME.txt,Léeme: cómo reutilizar estos ficheros,txt,2252,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/edades.csv,Códigos de edad,csv,293,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/edades.json,Códigos de edad,json,35587,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.csv,"Fuentes, conjuntos y licencias",csv,28261,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
@@ -12,7 +12,7 @@ catalogo/sexos.json,Códigos de sexo y su equivalencia en SDMX,json,34958,2026-1
 catalogo/territorios.csv,Catálogo de territorios,csv,13766,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/territorios.json,Catálogo de territorios,json,51576,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 condiciones.json,Condiciones de reutilización,json,34772,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-condiciones.txt,Condiciones de reutilización,txt,26580,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+condiciones.txt,Condiciones de reutilización,txt,26801,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 datos/indicadores/camas_1000_ocde.csv,Camas de hospital,csv,932464,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/camas_1000_ocde.json,Camas de hospital,json,244852,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/cita_primaria_48h_barometro.csv,"Personas que consiguen cita con su médico de familia en 24 o 48 horas, con número de respuestas",csv,23950,2026-12-07,sanidad,cis-barometro-sanitario
