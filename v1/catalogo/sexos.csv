@@ -1,0 +1,4 @@
+codigo,nombre,orden,codigo_sdmx
+T,Ambos sexos,0,_T
+H,Hombres,1,M
+M,Mujeres,2,F

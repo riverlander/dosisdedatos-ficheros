@@ -1,0 +1,30 @@
+Dosis de Datos · Ficheros abiertos · versión 1
+https://dosisdedatos.es
+
+Cada dato conserva las condiciones de uso de su fuente. No hay una licencia única.
+Quien reutilice estos ficheros debe:
+  1. Citar la fuente de cada dato, con el texto de la columna «cita».
+  2. Mencionar la fecha de última actualización de la fuente (columna «fecha_actualizacion_fuente»).
+  3. No desnaturalizar el sentido de los datos.
+  4. No sugerir que el Ministerio de Sanidad, el CIS, el INE, Eurostat o la OCDE
+     participan, patrocinan o apoyan su uso.
+
+Datos de la OCDE: hay que citarlos con su formato y obligar a citarlos igual a
+quien reciba una obra hecha con ellos.
+Datos de Eurostat: han sido filtrados y traducidos por Dosis de Datos.
+Eurostat no es responsable de este uso.
+
+Lo calculado por Dosis de Datos va marcado como «elaboración propia» y se puede
+reutilizar con la licencia CC BY 4.0, citando:
+  Dosis de Datos, elaboración propia a partir de datos de [nombre de las fuentes], https://dosisdedatos.es
+
+Códigos de sexo: T (total), H (hombres), M (mujeres). Ojo: en los ficheros de
+Eurostat y de la OCDE, M es hombres y F mujeres. Equivalencias en catalogo/sexos.csv.
+
+Power BI y Excel: los CSV usan punto decimal y UTF-8. En Power BI, al importar,
+elige la configuración regional «Inglés (Estados Unidos)» y el estilo de comillas
+«Csv» (QuoteStyle.Csv); si no, 9.94 puede leerse como 994. Para Excel, usa el
+botón de descarga en Excel del portal.
+
+Condiciones completas: https://dosisdedatos.es/condiciones
+No es una fuente oficial. Los datos pueden contener errores: https://dosisdedatos.es/avisos

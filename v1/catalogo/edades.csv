@@ -1,0 +1,10 @@
+codigo,nombre,orden,edad_desde,edad_hasta
+TOTAL,Todas las edades,0,,
+65+,65 y más años,83,65,
+70+,70 y más años,90,70,
+75+,75 y más años,97,75,
+80+,80 y más años,104,80,
+85+,85 y más años,111,85,
+90+,90 y más años,118,90,
+95+,95 y más años,125,95,
+100+,100 y más años,131,100,

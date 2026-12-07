@@ -1,0 +1,137 @@
+ruta,nombre,formato,bytes,fecha,fuente,licencia
+LEEME.txt,Léeme: cómo reutilizar estos ficheros,txt,1621,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/edades.csv,Códigos de edad,csv,293,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/edades.json,Códigos de edad,json,35587,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/fuentes.csv,"Fuentes, conjuntos y licencias",csv,28261,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/fuentes.json,"Fuentes, conjuntos y licencias",json,34772,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.csv,Catálogo de indicadores,csv,142428,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.json,Catálogo de indicadores,json,160174,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/periodos.csv,Periodos de los datos publicados,csv,3138,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/sexos.csv,Códigos de sexo y su equivalencia en SDMX,csv,79,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/sexos.json,Códigos de sexo y su equivalencia en SDMX,json,34958,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/territorios.csv,Catálogo de territorios,csv,13766,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/territorios.json,Catálogo de territorios,json,51576,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+condiciones.json,Condiciones de reutilización,json,34772,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+condiciones.txt,Condiciones de reutilización,txt,26170,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+datos/indicadores/camas_1000_ocde.csv,Camas de hospital,csv,932464,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/camas_1000_ocde.json,Camas de hospital,json,244852,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/cita_primaria_48h_barometro.csv,"Personas que consiguen cita con su médico de familia en 24 o 48 horas, con número de respuestas",csv,23307,2026-12-07,sanidad,cis-barometro-sanitario
+datos/indicadores/cita_primaria_48h_barometro.json,"Personas que consiguen cita con su médico de familia en 24 o 48 horas, con número de respuestas",json,19113,2026-12-07,sanidad,cis-barometro-sanitario
+datos/indicadores/cita_primaria_48h_inclasns.csv,Personas que consiguen cita con su médico de familia en 24 o 48 horas,csv,33406,2026-12-07,sanidad,cis-barometro-sanitario
+datos/indicadores/cita_primaria_48h_inclasns.json,Personas que consiguen cita con su médico de familia en 24 o 48 horas,json,30510,2026-12-07,sanidad,cis-barometro-sanitario
+datos/indicadores/consultas_medicas_hab_ocde.csv,Consultas médicas por habitante,csv,145041,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/consultas_medicas_hab_ocde.json,Consultas médicas por habitante,json,43264,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/consultas_medicina_primaria_inclasns.csv,Consultas al médico de atención primaria por persona y año,csv,198294,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/consultas_medicina_primaria_inclasns.json,Consultas al médico de atención primaria por persona y año,json,197802,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/enfermeras_ejercicio_1000_ocde.csv,Enfermeras en ejercicio,csv,590737,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/enfermeras_ejercicio_1000_ocde.json,Enfermeras en ejercicio,json,175995,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/enfermeria_primaria_1000_inclasns.csv,Enfermería de atención primaria por 1.000 personas asignadas,csv,91684,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/enfermeria_primaria_1000_inclasns.json,Enfermería de atención primaria por 1.000 personas asignadas,json,92537,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/espera_cadera_mediana_ocde.csv,Espera para una prótesis de cadera,csv,180435,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/espera_cadera_mediana_ocde.json,Espera para una prótesis de cadera,json,50927,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/espera_cataratas_mediana_ocde.csv,Espera para operarse de cataratas,csv,178211,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/espera_cataratas_mediana_ocde.json,Espera para operarse de cataratas,json,50967,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/espera_consulta_especialista_dias_inclasns.csv,Espera para una primera consulta con el especialista,csv,57351,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/espera_consulta_especialista_dias_inclasns.json,Espera para una primera consulta con el especialista,json,58756,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/espera_medico_familia_dias_barometro.csv,"Días de espera para el médico de familia, entre quienes esperaron más de un día",csv,23941,2026-12-07,sanidad,cis-barometro-sanitario
+datos/indicadores/espera_medico_familia_dias_barometro.json,"Días de espera para el médico de familia, entre quienes esperaron más de un día",json,19565,2026-12-07,sanidad,cis-barometro-sanitario
+datos/indicadores/espera_medico_familia_mas_un_dia_barometro.csv,Personas que esperaron más de un día porque no había cita antes,csv,24504,2026-12-07,sanidad,cis-barometro-sanitario
+datos/indicadores/espera_medico_familia_mas_un_dia_barometro.json,Personas que esperaron más de un día porque no había cita antes,json,20099,2026-12-07,sanidad,cis-barometro-sanitario
+datos/indicadores/espera_operacion_dias_inclasns.csv,Espera para una operación no urgente,csv,56945,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/espera_operacion_dias_inclasns.json,Espera para una operación no urgente,json,58344,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/espera_rodilla_mediana_ocde.csv,Espera para una prótesis de rodilla,csv,180019,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/espera_rodilla_mediana_ocde.json,Espera para una prótesis de rodilla,json,51044,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/esperanza_vida_65_ine.csv,Esperanza de vida a los 65 años,csv,366490,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/esperanza_vida_65_ine.json,Esperanza de vida a los 65 años,json,576472,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/esperanza_vida_nacer_ine.csv,Esperanza de vida al nacer,csv,375697,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/esperanza_vida_nacer_ine.json,Esperanza de vida al nacer,json,585831,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/esperanza_vida_nacer_ocde.csv,Esperanza de vida al nacer,csv,4476059,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/esperanza_vida_nacer_ocde.json,Esperanza de vida al nacer,json,1281638,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_ambulatorio_pct_ocde.csv,Parte del gasto sanitario que va a proveedores ambulatorios,csv,720971,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_ambulatorio_pct_ocde.json,Parte del gasto sanitario que va a proveedores ambulatorios,json,194395,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_bolsillo_pct_ocde.csv,Parte del gasto sanitario que pagan los hogares de su bolsillo,csv,974248,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_bolsillo_pct_ocde.json,Parte del gasto sanitario que pagan los hogares de su bolsillo,json,258072,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_corriente_hab_ppa_ocde.csv,Gasto sanitario por habitante,csv,1227587,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_corriente_hab_ppa_ocde.json,Gasto sanitario por habitante,json,332822,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_corriente_pib_ocde.csv,Gasto sanitario sobre el PIB,csv,1243865,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_corriente_pib_ocde.json,Gasto sanitario sobre el PIB,json,328869,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_farmacia_pct_egsp.csv,Parte del gasto sanitario público que va a recetas de farmacia,csv,97933,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_farmacia_pct_egsp.json,Parte del gasto sanitario público que va a recetas de farmacia,json,79897,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospitalaria_pct_egsp.csv,Parte del gasto sanitario público que va a hospitales y especialistas,csv,99497,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospitalaria_pct_egsp.json,Parte del gasto sanitario público que va a hospitales y especialistas,json,81513,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospitales_pct_ocde.csv,Parte del gasto sanitario que va a hospitales,csv,731494,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_hospitales_pct_ocde.json,Parte del gasto sanitario que va a hospitales,json,196317,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_minoristas_pct_ocde.csv,Parte del gasto sanitario que va a farmacias y otros minoristas,csv,734208,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_minoristas_pct_ocde.json,Parte del gasto sanitario que va a farmacias y otros minoristas,json,196917,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_primaria_pct_egsp.csv,Parte del gasto sanitario público que va a atención primaria,csv,97939,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_primaria_pct_egsp.json,Parte del gasto sanitario público que va a atención primaria,json,80158,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_hab_egsp.csv,Gasto sanitario público por habitante,csv,98297,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_hab_egsp.json,Gasto sanitario público por habitante,json,80460,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_pct_ocde.csv,Parte del gasto sanitario que es pública,csv,1193025,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_publico_pct_ocde.json,Parte del gasto sanitario que es pública,json,314110,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_publico_pib_egsp.csv,Gasto sanitario público sobre el PIB de la comunidad,csv,97164,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_pib_egsp.json,Gasto sanitario público sobre el PIB de la comunidad,json,79108,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_total_egsp.csv,Gasto sanitario público de la comunidad,csv,100220,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_total_egsp.json,Gasto sanitario público de la comunidad,json,82303,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_voluntario_pct_ocde.csv,Parte del gasto sanitario que pagan los seguros voluntarios,csv,906664,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_voluntario_pct_ocde.json,Parte del gasto sanitario que pagan los seguros voluntarios,json,241721,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/indice_envejecimiento_ine.csv,Índice de envejecimiento,csv,129279,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/indice_envejecimiento_ine.json,Índice de envejecimiento,json,201750,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/medicos_ejercicio_1000_ocde.csv,Médicos en ejercicio,csv,857625,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/medicos_ejercicio_1000_ocde.json,Médicos en ejercicio,json,249931,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/medicos_familia_plazas_siap.csv,Plazas de medicina de familia en atención primaria,csv,89470,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_familia_plazas_siap.json,Plazas de medicina de familia en atención primaria,json,78719,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_generalistas_1000_ocde.csv,Médicos generalistas,csv,707408,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/medicos_generalistas_1000_ocde.json,Médicos generalistas,json,201140,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/medicos_primaria_1000_inclasns.csv,Médicos de atención primaria por 1.000 personas asignadas,csv,86271,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/medicos_primaria_1000_inclasns.json,Médicos de atención primaria por 1.000 personas asignadas,json,87449,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_ajustada_eurostat.csv,"Mortalidad por todas las causas, ajustada por edad",csv,186970,2026-12-07,eurostat,eurostat-reutilizacion
+datos/indicadores/mortalidad_ajustada_eurostat.json,"Mortalidad por todas las causas, ajustada por edad",json,136111,2026-12-07,eurostat,eurostat-reutilizacion
+datos/indicadores/mortalidad_infantil_ine.csv,Mortalidad infantil,csv,370167,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/mortalidad_infantil_ine.json,Mortalidad infantil,json,580282,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/mortalidad_infantil_ocde.csv,Mortalidad infantil,csv,1623860,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/mortalidad_infantil_ocde.json,Mortalidad infantil,json,445752,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/mortalidad_prematura_cancer_inclasns.csv,Mortalidad prematura por cáncer,csv,455167,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_cancer_inclasns.json,Mortalidad prematura por cáncer,json,451064,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_cardiopatia_inclasns.csv,Mortalidad prematura por cardiopatía isquémica,csv,465917,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_cardiopatia_inclasns.json,Mortalidad prematura por cardiopatía isquémica,json,461795,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_cerebrovascular_inclasns.csv,Mortalidad prematura por enfermedad cerebrovascular,csv,474321,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_cerebrovascular_inclasns.json,Mortalidad prematura por enfermedad cerebrovascular,json,470215,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_diabetes_inclasns.csv,Mortalidad prematura por diabetes mellitus,csv,459589,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_diabetes_inclasns.json,Mortalidad prematura por diabetes mellitus,json,455446,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_epoc_inclasns.csv,Mortalidad prematura por EPOC,csv,450934,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_epoc_inclasns.json,Mortalidad prematura por EPOC,json,446793,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prevenible_ocde.csv,Mortalidad prevenible,csv,1757808,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/mortalidad_prevenible_ocde.json,Mortalidad prevenible,json,488655,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/mortalidad_tratable_ocde.csv,Mortalidad tratable,csv,1751579,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/mortalidad_tratable_ocde.json,Mortalidad tratable,json,482335,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/personas_por_medico_familia_siap.csv,Personas asignadas por cada médico de familia,csv,91646,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/personas_por_medico_familia_siap.json,Personas asignadas por cada médico de familia,json,81080,2026-12-07,sanidad,sanidad-aviso-legal
+datos/indicadores/pib_hab_ine.csv,PIB por habitante,csv,57310,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/pib_hab_ine.json,PIB por habitante,json,94749,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/poblacion_mayor_pct_ine.csv,Porcentaje de población de cierta edad o más,csv,990635,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/poblacion_mayor_pct_ine.json,Porcentaje de población de cierta edad o más,json,1558286,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/satisfaccion_sistema_inclasns.csv,Satisfacción con el sistema sanitario público,csv,173443,2026-12-07,sanidad,cis-barometro-sanitario
+datos/indicadores/satisfaccion_sistema_inclasns.json,Satisfacción con el sistema sanitario público,json,143619,2026-12-07,sanidad,cis-barometro-sanitario
+datos/indicadores/sin_atencion_por_lista_espera_eurostat.csv,Personas que se quedaron sin atención médica por lista de espera,csv,28753,2026-12-07,eurostat,eurostat-reutilizacion
+datos/indicadores/sin_atencion_por_lista_espera_eurostat.json,Personas que se quedaron sin atención médica por lista de espera,json,23615,2026-12-07,eurostat,eurostat-reutilizacion
+datos/indicadores/vida_saludable_nacer_inclasns.csv,Años de vida saludable al nacer,csv,228329,2026-12-07,sanidad,sanidad-inclasns
+datos/indicadores/vida_saludable_nacer_inclasns.json,Años de vida saludable al nacer,json,227389,2026-12-07,sanidad,sanidad-inclasns
+datos/observaciones.csv,Observaciones publicadas,csv,6660102,2026-12-07,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-AN.json,Andalucía,json,73836,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-AR.json,Aragón,json,73801,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-AS.json,Principado de Asturias,json,73868,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-CB.json,Cantabria,json,73807,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-CL.json,Castilla y León,json,73833,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-CM.json,Castilla-La Mancha,json,73855,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-CN.json,Canarias,json,73819,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-CT.json,Cataluña,json,73808,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-EX.json,Extremadura,json,73824,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-GA.json,Galicia,json,73803,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-IB.json,Illes Balears,json,73838,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-MC.json,Región de Murcia,json,73851,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-MD.json,Comunidad de Madrid,json,73825,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-NC.json,Comunidad Foral de Navarra,json,73855,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-PV.json,País Vasco,json,73819,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-RI.json,La Rioja,json,73801,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-VC.json,Comunitat Valenciana,json,73841,2026-12-07,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
