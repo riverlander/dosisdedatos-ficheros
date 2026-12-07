@@ -1,4 +1,4 @@
-{"esquema":"1.0","fecha_exportacion":"2026-12-07T10:50:53.747967+00:00",
+{"esquema":"1.0","fecha_exportacion":"2026-12-07T13:02:17.719090+00:00",
 "conjuntos":[
 {"conjunto_id":"eurostat.mortalidad_ajustada","fecha_actualizacion_fuente":"2026-03-13","fecha_ultima_comprobacion":"2026-12-07T10:18:45.170868+00:00","fecha_ultima_carga":"2026-12-07T08:00:58.527926+00:00"},
 {"conjunto_id":"eurostat.sin_atencion_lista_espera","fecha_actualizacion_fuente":"2026-10-20","fecha_ultima_comprobacion":"2026-12-07T10:18:48.329711+00:00","fecha_ultima_carga":"2026-12-07T10:18:48.329711+00:00"},
@@ -18,9 +18,9 @@
 {"conjunto_id":"ocde.df_phys_cat","fecha_actualizacion_fuente":"2026-11-16","fecha_ultima_comprobacion":"2026-12-07T10:22:07.097816+00:00","fecha_ultima_carga":"2026-12-07T09:06:39.413443+00:00"},
 {"conjunto_id":"ocde.df_sha","fecha_actualizacion_fuente":"2026-11-03","fecha_ultima_comprobacion":"2026-12-07T10:21:11.959500+00:00","fecha_ultima_carga":"2026-12-07T10:21:11.959500+00:00"},
 {"conjunto_id":"ocde.df_waiting","fecha_actualizacion_fuente":"2026-11-13","fecha_ultima_comprobacion":"2026-12-07T10:22:38.299014+00:00","fecha_ultima_carga":"2026-12-07T09:07:02.376043+00:00"},
-{"conjunto_id":"sanidad.barometro","fecha_actualizacion_fuente":"2026-03-20","fecha_ultima_comprobacion":"2026-12-07T10:47:09.235923+00:00","fecha_ultima_carga":"2026-12-07T09:03:42.483233+00:00"},
-{"conjunto_id":"sanidad.egsp","fecha_actualizacion_fuente":"2026-05-05","fecha_ultima_comprobacion":"2026-12-07T10:47:30.643812+00:00","fecha_ultima_carga":"2026-12-07T10:27:50.172555+00:00"},
-{"conjunto_id":"sanidad.inclasns","fecha_actualizacion_fuente":null,"fecha_ultima_comprobacion":"2026-12-07T10:46:10.355223+00:00","fecha_ultima_carga":"2026-12-07T10:46:10.355223+00:00"},
-{"conjunto_id":"sanidad.inclasns_barometro","fecha_actualizacion_fuente":null,"fecha_ultima_comprobacion":"2026-12-07T10:47:01.388645+00:00","fecha_ultima_carga":"2026-12-07T09:26:05.933807+00:00"},
-{"conjunto_id":"sanidad.siap_profesionales","fecha_actualizacion_fuente":null,"fecha_ultima_comprobacion":"2026-12-07T10:47:37.664715+00:00","fecha_ultima_carga":"2026-12-07T09:03:57.465209+00:00"}
+{"conjunto_id":"sanidad.barometro","fecha_actualizacion_fuente":"2026-03-20","fecha_ultima_comprobacion":"2026-12-07T12:59:14.178568+00:00","fecha_ultima_carga":"2026-12-07T12:59:14.178568+00:00"},
+{"conjunto_id":"sanidad.egsp","fecha_actualizacion_fuente":"2026-05-05","fecha_ultima_comprobacion":"2026-12-07T12:59:38.771732+00:00","fecha_ultima_carga":"2026-12-07T12:59:38.771732+00:00"},
+{"conjunto_id":"sanidad.inclasns","fecha_actualizacion_fuente":null,"fecha_ultima_comprobacion":"2026-12-07T12:58:13.910335+00:00","fecha_ultima_carga":"2026-12-07T10:46:10.355223+00:00"},
+{"conjunto_id":"sanidad.inclasns_barometro","fecha_actualizacion_fuente":null,"fecha_ultima_comprobacion":"2026-12-07T12:59:06.104084+00:00","fecha_ultima_carga":"2026-12-07T09:26:05.933807+00:00"},
+{"conjunto_id":"sanidad.siap_profesionales","fecha_actualizacion_fuente":null,"fecha_ultima_comprobacion":"2026-12-07T12:59:46.821182+00:00","fecha_ultima_carga":"2026-12-07T09:03:57.465209+00:00"}
 ]}

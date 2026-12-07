@@ -21,6 +21,13 @@ reutilizar con la licencia CC BY 4.0, citando:
 Códigos de sexo: T (total), H (hombres), M (mujeres). Ojo: en los ficheros de
 Eurostat y de la OCDE, M es hombres y F mujeres. Equivalencias en catalogo/sexos.csv.
 
+Decimales: cada valor lleva todos los decimales de su fuente, sin redondear.
+Para mostrarlo, redondea una sola vez a los decimales de su unidad (campo
+«unidad_decimales» del catálogo de indicadores). Si redondeas antes a otro
+número de decimales, algunas cifras pueden salir con una décima de más.
+Algunas fuentes publican valores ya redondeados (parte de INCLASNS): esos van
+tal como los da la fuente.
+
 Power BI y Excel: los CSV usan punto decimal y UTF-8. En Power BI, al importar,
 elige la configuración regional «Inglés (Estados Unidos)» y el estilo de comillas
 «Csv» (QuoteStyle.Csv); si no, 9.94 puede leerse como 994. Para Excel, usa el
