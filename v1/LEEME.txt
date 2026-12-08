@@ -47,8 +47,10 @@ Columnas nuevas como
 nombre, no por su posición.
 
 Territorios: catalogo/territorios solo lleva los que tienen datos. Por eso un
-grupo (ocde, ue27) puede verse con menos miembros de los que tiene. En cada
-grupo, «desde» es el primer día como miembro de pleno derecho.
+grupo (ocde, ue27) puede verse con menos miembros de los que tiene. Hoy ue27
+lleva 22 de los 27 países de la Unión Europea, los que también son de la OCDE:
+faltan Bulgaria, Chipre, Croacia, Malta y Rumanía, que no tienen datos aquí. En
+cada grupo, «desde» es el primer día como miembro de pleno derecho.
 
 Tipos de territorio: «pais», «ccaa» (comunidad autónoma), «ciudad_autonoma»
 (Ceuta, Melilla), «agregado» (ES-CEML, Ceuta y Melilla juntas, cuando la fuente
