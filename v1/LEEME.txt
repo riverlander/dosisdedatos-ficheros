@@ -32,6 +32,16 @@ Territorios: catalogo/territorios solo lleva los que tienen datos. Por eso un
 grupo (ocde, ue27) puede verse con menos miembros de los que tiene. En cada
 grupo, «desde» es el primer día como miembro de pleno derecho.
 
+Tipos de territorio: «pais», «ccaa» (comunidad autónoma), «ciudad_autonoma»
+(Ceuta, Melilla), «agregado» (ES-CEML, Ceuta y Melilla juntas, cuando la fuente
+las da así) y «conjunto_ccaa». Este último es ES-CCAA, «Conjunto de las
+comunidades autónomas»: el sector «Comunidades autónomas» del gasto sanitario
+público (EGSP). Sirve de referencia para comparar comunidades. No es España (no
+incluye la Administración central, la Seguridad Social, las mutualidades de
+funcionarios ni las corporaciones locales) y no es una comunidad: no entra en
+las clasificaciones. La lista de tipos puede crecer: un lector debe tolerar
+tipos nuevos.
+
 Clasificaciones: el campo «orden_clasificacion» del catálogo de indicadores dice
 qué va en el puesto 1 al ordenar territorios: «mas_alto_primero» (el valor más
 alto), «mas_bajo_primero» (el valor más bajo) o vacío (sin puesto). El orden lo

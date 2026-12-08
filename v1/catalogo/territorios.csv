@@ -20,6 +20,7 @@ ES-RI,ccaa,La Rioja,La Rioja,ES,17,"[{""sistema"":""barometro"",""codigo"":""Rio
 ES-CE,ciudad_autonoma,Ceuta,Ceuta,ES,18,"[{""sistema"":""barometro"",""codigo"":""Ceuta (Ciudad Autónoma de)""},{""sistema"":""inclasns"",""codigo"":""48""},{""sistema"":""ine"",""codigo"":""18""},{""sistema"":""nuts"",""codigo"":""ES63""}]",[]
 ES-ML,ciudad_autonoma,Melilla,Melilla,ES,19,"[{""sistema"":""barometro"",""codigo"":""Melilla (Ciudad Autónoma de)""},{""sistema"":""inclasns"",""codigo"":""49""},{""sistema"":""ine"",""codigo"":""19""},{""sistema"":""nuts"",""codigo"":""ES64""}]",[]
 ES-CEML,agregado,Ceuta y Melilla,Ceuta y Melilla,ES,20,"[{""sistema"":""siap"",""codigo"":""CEUTA y MELILLA (INGESA)""}]",[]
+ES-CCAA,conjunto_ccaa,Conjunto de las comunidades autónomas,Conjunto de las CCAA,ES,21,"[{""sistema"":""egsp"",""codigo"":""Comunidades Autónomas""}]",[]
 DE,pais,Alemania,Alemania,,101,"[{""sistema"":""ocde"",""codigo"":""DEU""}]","[{""grupo"":""ocde"",""desde"":""1961-09-30"",""hasta"":null},{""grupo"":""ue27"",""desde"":""1958-01-01"",""hasta"":null}]"
 AU,pais,Australia,Australia,,102,"[{""sistema"":""ocde"",""codigo"":""AUS""}]","[{""grupo"":""ocde"",""desde"":""1971-06-07"",""hasta"":null}]"
 AT,pais,Austria,Austria,,103,"[{""sistema"":""ocde"",""codigo"":""AUT""}]","[{""grupo"":""ocde"",""desde"":""1961-09-30"",""hasta"":null},{""grupo"":""ue27"",""desde"":""1995-01-01"",""hasta"":null}]"
