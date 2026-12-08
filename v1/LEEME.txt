@@ -32,6 +32,13 @@ Territorios: catalogo/territorios solo lleva los que tienen datos. Por eso un
 grupo (ocde, ue27) puede verse con menos miembros de los que tiene. En cada
 grupo, «desde» es el primer día como miembro de pleno derecho.
 
+Clasificaciones: el campo «orden_clasificacion» del catálogo de indicadores dice
+qué va en el puesto 1 al ordenar territorios: «mas_alto_primero» (el valor más
+alto), «mas_bajo_primero» (el valor más bajo) o vacío (sin puesto). El orden lo
+fija Israel Álvarez Ramos, indicador a indicador. Es una forma de ordenar, no un
+juicio: no dice qué valor es mejor ni peor. Las posiciones de territorios/ son
+elaboración propia y siguen este campo.
+
 Power BI y Excel: los CSV usan punto decimal y UTF-8. En Power BI, al importar,
 elige la configuración regional «Inglés (Estados Unidos)» y el estilo de comillas
 «Csv» (QuoteStyle.Csv); si no, 9.94 puede leerse como 994. Para Excel, usa el
