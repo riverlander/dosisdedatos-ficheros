@@ -28,6 +28,14 @@ número de decimales, algunas cifras pueden salir con una décima de más.
 Algunas fuentes publican valores ya redondeados (parte de INCLASNS): esos van
 tal como los da la fuente.
 
+Encuestas: «muestra» es el número de personas entrevistadas con respuesta
+válida, sin ponderar. «muestra_efectiva» es a cuántas entrevistas sin pesos
+equivale esa muestra una vez ponderada (tamaño efectivo de Kish), y es menor.
+«inferior» y «superior» son el margen de error al 95 %, calculado con el
+tamaño efectivo (hoy, en el Barómetro Sanitario). Columnas nuevas como
+«muestra_efectiva» se añaden al final de la fila: lee las columnas por su
+nombre, no por su posición.
+
 Territorios: catalogo/territorios solo lleva los que tienen datos. Por eso un
 grupo (ocde, ue27) puede verse con menos miembros de los que tiene. En cada
 grupo, «desde» es el primer día como miembro de pleno derecho.
