@@ -28,11 +28,21 @@ número de decimales, algunas cifras pueden salir con una décima de más.
 Algunas fuentes publican valores ya redondeados (parte de INCLASNS): esos van
 tal como los da la fuente.
 
-Encuestas: «muestra» es el número de personas entrevistadas con respuesta
-válida, sin ponderar. «muestra_efectiva» es a cuántas entrevistas sin pesos
-equivale esa muestra una vez ponderada (tamaño efectivo de Kish), y es menor.
-«inferior» y «superior» son el margen de error al 95 %, calculado con el
-tamaño efectivo (hoy, en el Barómetro Sanitario). Columnas nuevas como
+Encuestas: «muestra» es el número de personas entrevistadas que entran en el
+cálculo, sin ponderar; la definición de cada indicador dice quiénes.
+«muestra_efectiva» es a cuántas entrevistas sin pesos equivale esa muestra una
+vez ponderada (tamaño efectivo de Kish), y es menor. Solo recoge la precisión
+que se pierde porque los pesos son desiguales, no todo el efecto del diseño de
+la encuesta.
+
+«inferior» y «superior» son los dos extremos de un intervalo (de confianza, en
+las encuestas), no un margen que se suma y se resta: la distancia al valor
+puede ser distinta a cada lado. En el Barómetro Sanitario son el intervalo al
+95 %, con el tamaño efectivo en lugar del número de entrevistas: método de
+Wilson para los porcentajes, y media ± z · desviación típica ponderada /
+√tamaño efectivo para la media de días; z = 1,959964.
+
+Columnas nuevas como
 «muestra_efectiva» se añaden al final de la fila: lee las columnas por su
 nombre, no por su posición.
 
