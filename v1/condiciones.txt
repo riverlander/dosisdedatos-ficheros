@@ -231,6 +231,12 @@ Cita: Fuente: Ministerio de Sanidad. Estadística de Gasto Sanitario Público (E
 Última actualización de la fuente: 2026-05-05
 Reutilización autorizada para usos comerciales y no comerciales. Citar la fuente y la fecha de la última actualización. No desnaturalizar el contenido. No usar logotipos ni marcas. No dar a entender que el Ministerio autoriza el enlace. Cubre todos los subdominios de sanidad.gob.es (INCLASNS y la Consulta Interactiva incluidos).
 
+Ministerio de Sanidad · Registro de Actividad de Atención Especializada (RAE-CMBD), estadísticos por GRD por comunidad
+Licencia: Aviso legal de sanidad.gob.es (condiciones propias de reutilización) (https://www.sanidad.gob.es/avisoLegal/home.htm)
+Atribución: Fuente: Ministerio de Sanidad.
+Cita: Fuente: Ministerio de Sanidad. Registro de Actividad de Atención Especializada (RAE-CMBD), estadísticos por GRD por comunidad.
+Reutilización autorizada para usos comerciales y no comerciales. Citar la fuente y la fecha de la última actualización. No desnaturalizar el contenido. No usar logotipos ni marcas. No dar a entender que el Ministerio autoriza el enlace. Cubre todos los subdominios de sanidad.gob.es (INCLASNS y la Consulta Interactiva incluidos).
+
 Ministerio de Sanidad · Indicadores Clave del Sistema Nacional de Salud (INCLASNS)
 Licencia: Términos de uso de INCLASNS (condiciones propias del Ministerio de Sanidad) (https://inclasns.sanidad.gob.es/terms)
 Atribución: Fuente: Ministerio de Sanidad.
