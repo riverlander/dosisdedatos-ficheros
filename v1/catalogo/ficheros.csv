@@ -4,8 +4,8 @@ catalogo/edades.csv,Códigos de edad,csv,438,2026-12-11,eurostat+ine+ocde+sanida
 catalogo/edades.json,Códigos de edad,json,39679,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.csv,"Fuentes, conjuntos y licencias",csv,31022,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.json,"Fuentes, conjuntos y licencias",json,38427,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.csv,Catálogo de indicadores,csv,235909,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.json,Catálogo de indicadores,json,265979,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.csv,Catálogo de indicadores,csv,237010,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.json,Catálogo de indicadores,json,267080,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/periodos.csv,Periodos de los datos publicados,csv,3138,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.csv,Códigos de sexo y su equivalencia en SDMX,csv,79,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.json,Códigos de sexo y su equivalencia en SDMX,json,38610,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
@@ -48,9 +48,9 @@ datos/indicadores/espera_cadera_mediana_ocde.json,Espera para una prótesis de c
 datos/indicadores/espera_cataratas_mediana_ocde.csv,Espera para operarse de cataratas,csv,178475,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/espera_cataratas_mediana_ocde.json,Espera para operarse de cataratas,json,57029,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/espera_colecistectomia_dias_inclasns.csv,Espera para operarse de la vesícula (colecistectomía),csv,56878,2026-12-11,sanidad,sanidad-inclasns
-datos/indicadores/espera_colecistectomia_dias_inclasns.json,Espera para operarse de la vesícula (colecistectomía),json,65069,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/espera_colecistectomia_dias_inclasns.json,Espera para operarse de la vesícula (colecistectomía),json,65216,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/espera_consulta_especialista_dias_inclasns.csv,Espera para una primera consulta con el especialista,csv,57639,2026-12-11,sanidad,sanidad-inclasns
-datos/indicadores/espera_consulta_especialista_dias_inclasns.json,Espera para una primera consulta con el especialista,json,66458,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/espera_consulta_especialista_dias_inclasns.json,Espera para una primera consulta con el especialista,json,66940,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/espera_consulta_mas_2_meses_pct_inclasns.csv,Personas que esperan más de 60 días la primera consulta con el especialista,csv,59235,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/espera_consulta_mas_2_meses_pct_inclasns.json,Personas que esperan más de 60 días la primera consulta con el especialista,json,68175,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/espera_histerectomia_dias_inclasns.csv,Espera para operarse del útero (histerectomía),csv,36362,2026-12-11,sanidad,sanidad-inclasns
@@ -59,10 +59,10 @@ datos/indicadores/espera_medico_familia_dias_barometro.csv,"Días de espera para
 datos/indicadores/espera_medico_familia_dias_barometro.json,"Días de espera para el médico de familia, entre quienes esperaron más de un día",json,25086,2026-12-08,sanidad,cis-barometro-sanitario
 datos/indicadores/espera_medico_familia_mas_un_dia_barometro.csv,Personas que esperaron más de un día porque no había cita antes,csv,28026,2026-12-08,sanidad,cis-barometro-sanitario
 datos/indicadores/espera_medico_familia_mas_un_dia_barometro.json,Personas que esperaron más de un día porque no había cita antes,json,25345,2026-12-08,sanidad,cis-barometro-sanitario
-datos/indicadores/espera_operacion_dias_inclasns.csv,Espera para una operación no urgente,csv,57247,2026-12-11,sanidad,sanidad-inclasns
-datos/indicadores/espera_operacion_dias_inclasns.json,Espera para una operación no urgente,json,66283,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/espera_operacion_dias_inclasns.csv,Espera para una operación no urgente,csv,56844,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/espera_operacion_dias_inclasns.json,Espera para una operación no urgente,json,66025,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/espera_operacion_mas_6_meses_pct_inclasns.csv,Personas que llevan más de seis meses esperando una operación no urgente,csv,56345,2026-12-11,sanidad,sanidad-inclasns
-datos/indicadores/espera_operacion_mas_6_meses_pct_inclasns.json,Personas que llevan más de seis meses esperando una operación no urgente,json,64677,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/espera_operacion_mas_6_meses_pct_inclasns.json,Personas que llevan más de seis meses esperando una operación no urgente,json,64817,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/espera_protesis_rodilla_dias_inclasns.csv,Espera para una prótesis de rodilla,csv,37359,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/espera_protesis_rodilla_dias_inclasns.json,Espera para una prótesis de rodilla,json,44086,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/espera_rodilla_mediana_ocde.csv,Espera para una prótesis de rodilla,csv,180286,2026-12-07,ocde,ocde-condiciones
@@ -160,7 +160,7 @@ datos/indicadores/mortalidad_tratable_ocde.json,Mortalidad tratable,json,544317,
 datos/indicadores/pacientes_espera_consulta_1000_inclasns.csv,"Personas en lista de espera para una primera consulta con el especialista, por 1.000 personas con tarjeta sanitaria",csv,60664,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/pacientes_espera_consulta_1000_inclasns.json,"Personas en lista de espera para una primera consulta con el especialista, por 1.000 personas con tarjeta sanitaria",json,69154,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/pacientes_espera_operacion_1000_inclasns.csv,"Personas en lista de espera para una operación no urgente, por 1.000 personas con tarjeta sanitaria",csv,60813,2026-12-11,sanidad,sanidad-inclasns
-datos/indicadores/pacientes_espera_operacion_1000_inclasns.json,"Personas en lista de espera para una operación no urgente, por 1.000 personas con tarjeta sanitaria",json,69424,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/pacientes_espera_operacion_1000_inclasns.json,"Personas en lista de espera para una operación no urgente, por 1.000 personas con tarjeta sanitaria",json,69571,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/pediatria_plazas_siap.csv,Plazas de pediatría en los equipos de atención primaria,csv,92094,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/pediatria_plazas_siap.json,Plazas de pediatría en los equipos de atención primaria,json,90551,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/personas_por_medico_familia_siap.csv,Personas asignadas por cada médico de familia,csv,97097,2026-12-11,sanidad,sanidad-aviso-legal
@@ -181,7 +181,7 @@ datos/indicadores/urgencias_primaria_1000_inclasns.csv,"Urgencias atendidas en a
 datos/indicadores/urgencias_primaria_1000_inclasns.json,"Urgencias atendidas en atención primaria, por 1.000 personas asignadas",json,47967,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/vida_saludable_nacer_inclasns.csv,Años de vida saludable al nacer,csv,229429,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/vida_saludable_nacer_inclasns.json,Años de vida saludable al nacer,json,253886,2026-12-11,sanidad,sanidad-inclasns
-datos/observaciones.csv,Observaciones publicadas,csv,8555132,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+datos/observaciones.csv,Observaciones publicadas,csv,8554923,2026-12-11,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 territorios/ES-AN.json,Andalucía,json,137743,2026-12-11,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 territorios/ES-AR.json,Aragón,json,137711,2026-12-11,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 territorios/ES-AS.json,Principado de Asturias,json,137797,2026-12-11,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
