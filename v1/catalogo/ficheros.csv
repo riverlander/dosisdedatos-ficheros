@@ -4,8 +4,8 @@ catalogo/edades.csv,Códigos de edad,csv,438,2026-12-16,eurostat+ine+ocde+sanida
 catalogo/edades.json,Códigos de edad,json,74490,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.csv,"Fuentes, conjuntos y licencias",csv,56927,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.json,"Fuentes, conjuntos y licencias",json,73268,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.csv,Catálogo de indicadores,csv,616975,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.json,Catálogo de indicadores,json,689208,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.csv,Catálogo de indicadores,csv,617609,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.json,Catálogo de indicadores,json,689842,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/periodos.csv,Periodos de los datos publicados,csv,3138,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.csv,Códigos de sexo y su equivalencia en SDMX,csv,79,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.json,Códigos de sexo y su equivalencia en SDMX,json,73421,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
@@ -360,9 +360,9 @@ datos/indicadores/personas_por_medico_familia_siap.json,Personas asignadas por c
 datos/indicadores/peso_medio_hospital_publico_grd.csv,Complejidad media de las hospitalizaciones en hospitales públicos (peso medio),csv,366402,2026-12-09,sanidad,sanidad-aviso-legal
 datos/indicadores/peso_medio_hospital_publico_grd.json,Complejidad media de las hospitalizaciones en hospitales públicos (peso medio),json,366588,2026-12-09,sanidad,sanidad-aviso-legal
 datos/indicadores/pib_hab_ine.csv,PIB por habitante,csv,57847,2026-12-16,ine,ine-cc-by-4.0
-datos/indicadores/pib_hab_ine.json,PIB por habitante,json,107563,2026-12-16,ine,ine-cc-by-4.0
+datos/indicadores/pib_hab_ine.json,PIB por habitante,json,107930,2026-12-16,ine,ine-cc-by-4.0
 datos/indicadores/poblacion_1_julio_ine.csv,Población residente a 1 de julio,csv,403824,2026-12-16,ine,ine-cc-by-4.0
-datos/indicadores/poblacion_1_julio_ine.json,Población residente a 1 de julio,json,707038,2026-12-16,ine,ine-cc-by-4.0
+datos/indicadores/poblacion_1_julio_ine.json,Población residente a 1 de julio,json,707305,2026-12-16,ine,ine-cc-by-4.0
 datos/indicadores/poblacion_mayor_pct_ine.csv,Porcentaje de población de cierta edad o más,csv,998972,2026-12-07,ine,ine-cc-by-4.0
 datos/indicadores/poblacion_mayor_pct_ine.json,Porcentaje de población de cierta edad o más,json,1757988,2026-12-07,ine,ine-cc-by-4.0
 datos/indicadores/primeras_consultas_pct_sns_siae.csv,Primeras consultas sobre el total (hospitales del SNS),csv,55685,2026-12-11,sanidad,sanidad-aviso-legal
