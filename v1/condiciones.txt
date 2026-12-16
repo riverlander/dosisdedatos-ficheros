@@ -127,7 +127,14 @@ Instituto Nacional de Estadística (INE) · Contabilidad Regional de España. PI
 Licencia: Creative Commons Reconocimiento 4.0 (CC BY 4.0), con condiciones propias del INE (https://www.ine.es/dyngs/AYU/index.htm?cid=125)
 Atribución: Elaboración propia con datos extraídos del sitio web del INE: www.ine.es
 Cita: Fuente: Sitio web del INE: www.ine.es
-Última actualización de la fuente: 2026-10-07
+Última actualización de la fuente: 2026-12-16
+Citar la fuente. Mencionar la fecha de la última actualización. No sugerir que el INE participa, patrocina o apoya la reutilización. Solo cubre la información cuya fuente original es el propio INE.
+
+Instituto Nacional de Estadística (INE) · Estadística Continua de Población. Población residente a 1 de julio, todas las edades (tabla 56940)
+Licencia: Creative Commons Reconocimiento 4.0 (CC BY 4.0), con condiciones propias del INE (https://www.ine.es/dyngs/AYU/index.htm?cid=125)
+Atribución: Elaboración propia con datos extraídos del sitio web del INE: www.ine.es
+Cita: Fuente: Sitio web del INE: www.ine.es
+Última actualización de la fuente: 2026-11-24
 Citar la fuente. Mencionar la fecha de la última actualización. No sugerir que el INE participa, patrocina o apoya la reutilización. Solo cubre la información cuya fuente original es el propio INE.
 
 Instituto Nacional de Estadística (INE) · Indicadores Demográficos Básicos. Proporción de personas mayores de cierta edad (tabla 1451)
