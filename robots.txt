@@ -1,3 +1,0 @@
-# Sin indexar hasta la fecha de salida del portal (docs/proyecto.md). Se quita ese día.
-User-agent: *
-Disallow: /

@@ -4,8 +4,8 @@ catalogo/edades.csv,Códigos de edad,csv,438,2026-12-16,eurostat+ine+ocde+sanida
 catalogo/edades.json,Códigos de edad,json,74490,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.csv,"Fuentes, conjuntos y licencias",csv,56927,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.json,"Fuentes, conjuntos y licencias",json,73268,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.csv,Catálogo de indicadores,csv,621656,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.json,Catálogo de indicadores,json,693885,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.csv,Catálogo de indicadores,csv,623979,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.json,Catálogo de indicadores,json,696208,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/periodos.csv,Periodos de los datos publicados,csv,3138,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.csv,Códigos de sexo y su equivalencia en SDMX,csv,79,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.json,Códigos de sexo y su equivalencia en SDMX,json,73421,2026-12-16,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
@@ -112,7 +112,7 @@ datos/indicadores/consultas_todos_siae.json,Consultas de especialista en el hosp
 datos/indicadores/coste_medio_hospital_publico_grd.csv,Coste medio estimado de una hospitalización en hospitales públicos,csv,366378,2026-12-09,sanidad,sanidad-aviso-legal
 datos/indicadores/coste_medio_hospital_publico_grd.json,Coste medio estimado de una hospitalización en hospitales públicos,json,367139,2026-12-09,sanidad,sanidad-aviso-legal
 datos/indicadores/demandas_112_061_1000_inclasns.csv,"Llamadas y avisos sanitarios al 112 y al 061, por 1.000 personas asignadas",csv,57732,2026-12-11,sanidad,sanidad-inclasns
-datos/indicadores/demandas_112_061_1000_inclasns.json,"Llamadas y avisos sanitarios al 112 y al 061, por 1.000 personas asignadas",json,67152,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/demandas_112_061_1000_inclasns.json,"Llamadas y avisos sanitarios al 112 y al 061, por 1.000 personas asignadas",json,67382,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/enfermeras_ejercicio_1000_ocde.csv,Enfermeras en ejercicio,csv,591644,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/enfermeras_ejercicio_1000_ocde.json,Enfermeras en ejercicio,json,197579,2026-12-07,ocde,ocde-condiciones
 datos/indicadores/enfermeria_112_061_plazas_siap.csv,Plazas de enfermería en los servicios de urgencias y emergencias 112/061,csv,64976,2026-12-11,sanidad,sanidad-aviso-legal
@@ -388,7 +388,7 @@ datos/indicadores/sin_atencion_por_lista_espera_eurostat.json,Personas que se qu
 datos/indicadores/urgencias_1000_sns_siae.csv,Urgencias atendidas en el hospital por 1.000 habitantes (hospitales del SNS),csv,53698,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_1000_sns_siae.json,Urgencias atendidas en el hospital por 1.000 habitantes (hospitales del SNS),json,65594,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_1000_todos_siae.csv,Urgencias atendidas en el hospital por 1.000 habitantes (todos los hospitales),csv,54838,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_1000_todos_siae.json,Urgencias atendidas en el hospital por 1.000 habitantes (todos los hospitales),json,65225,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_1000_todos_siae.json,Urgencias atendidas en el hospital por 1.000 habitantes (todos los hospitales),json,65597,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_financiacion_publica_sns_siae.csv,Urgencias atendidas en el hospital con financiación pública (hospitales del SNS),csv,55826,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_financiacion_publica_sns_siae.json,Urgencias atendidas en el hospital con financiación pública (hospitales del SNS),json,70375,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_financiacion_publica_todos_siae.csv,Urgencias atendidas en el hospital con financiación pública (todos los hospitales),csv,56974,2026-12-11,sanidad,sanidad-aviso-legal
@@ -398,13 +398,13 @@ datos/indicadores/urgencias_financiacion_total_sns_siae.json,"Urgencias atendida
 datos/indicadores/urgencias_financiacion_total_todos_siae.csv,"Urgencias atendidas en el hospital, total de la tabla de financiación (todos los hospitales)",csv,56454,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_financiacion_total_todos_siae.json,"Urgencias atendidas en el hospital, total de la tabla de financiación (todos los hospitales)",json,69378,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_hospital_1000_inclasns.csv,"Urgencias atendidas en los hospitales, por 1.000 habitantes",csv,89935,2026-12-11,sanidad,sanidad-inclasns
-datos/indicadores/urgencias_hospital_1000_inclasns.json,"Urgencias atendidas en los hospitales, por 1.000 habitantes",json,101066,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/urgencias_hospital_1000_inclasns.json,"Urgencias atendidas en los hospitales, por 1.000 habitantes",json,102541,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/urgencias_ingresadas_pct_sns_siae.csv,Urgencias que acaban en ingreso (hospitales del SNS),csv,56229,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_ingresadas_pct_sns_siae.json,Urgencias que acaban en ingreso (hospitales del SNS),json,67730,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_ingresadas_pct_todos_siae.csv,Urgencias que acaban en ingreso (todos los hospitales),csv,57307,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_ingresadas_pct_todos_siae.json,Urgencias que acaban en ingreso (todos los hospitales),json,67537,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_primaria_1000_inclasns.csv,"Urgencias atendidas en atención primaria, por 1.000 personas asignadas",csv,41586,2026-12-11,sanidad,sanidad-inclasns
-datos/indicadores/urgencias_primaria_1000_inclasns.json,"Urgencias atendidas en atención primaria, por 1.000 personas asignadas",json,49955,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/urgencias_primaria_1000_inclasns.json,"Urgencias atendidas en atención primaria, por 1.000 personas asignadas",json,50201,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/urgencias_sns_siae.csv,Urgencias atendidas en el hospital (hospitales del SNS),csv,52420,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_sns_siae.json,Urgencias atendidas en el hospital (hospitales del SNS),json,64078,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_todos_siae.csv,Urgencias atendidas en el hospital (todos los hospitales),csv,53604,2026-12-11,sanidad,sanidad-aviso-legal
