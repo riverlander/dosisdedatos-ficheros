@@ -123,6 +123,13 @@ Cita: Fuente: Sitio web del INE: www.ine.es
 Última actualización de la fuente: 2026-11-18
 Citar la fuente. Mencionar la fecha de la última actualización. No sugerir que el INE participa, patrocina o apoya la reutilización. Solo cubre la información cuya fuente original es el propio INE.
 
+Instituto Nacional de Estadística (INE) · Encuesta de Presupuestos Familiares. Gasto medio por persona en sanidad (tabla 73991) y su coeficiente de variación (tabla 74004)
+Licencia: Creative Commons Reconocimiento 4.0 (CC BY 4.0), con condiciones propias del INE (https://www.ine.es/dyngs/AYU/index.htm?cid=125)
+Atribución: Elaboración propia con datos extraídos del sitio web del INE: www.ine.es
+Cita: Fuente: Sitio web del INE: www.ine.es
+Última actualización de la fuente: 2026-11-05
+Citar la fuente. Mencionar la fecha de la última actualización. No sugerir que el INE participa, patrocina o apoya la reutilización. Solo cubre la información cuya fuente original es el propio INE.
+
 Instituto Nacional de Estadística (INE) · Indicadores Demográficos Básicos. Índice de envejecimiento (tabla 1452)
 Licencia: Creative Commons Reconocimiento 4.0 (CC BY 4.0), con condiciones propias del INE (https://www.ine.es/dyngs/AYU/index.htm?cid=125)
 Atribución: Elaboración propia con datos extraídos del sitio web del INE: www.ine.es

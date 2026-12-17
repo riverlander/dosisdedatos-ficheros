@@ -1,18 +1,18 @@
 ruta,nombre,formato,bytes,fecha,fuente,licencia
 LEEME.txt,Léeme: cómo reutilizar estos ficheros,txt,4499,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/edades.csv,Códigos de edad,csv,438,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/edades.json,Códigos de edad,json,77832,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/fuentes.csv,"Fuentes, conjuntos y licencias",csv,59691,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/fuentes.json,"Fuentes, conjuntos y licencias",json,76612,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.csv,Catálogo de indicadores,csv,632697,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.json,Catálogo de indicadores,json,705648,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/edades.json,Códigos de edad,json,78877,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/fuentes.csv,"Fuentes, conjuntos y licencias",csv,60441,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/fuentes.json,"Fuentes, conjuntos y licencias",json,77658,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.csv,Catálogo de indicadores,csv,637219,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.json,Catálogo de indicadores,json,710531,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/periodos.csv,Periodos de los datos publicados,csv,3138,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.csv,Códigos de sexo y su equivalencia en SDMX,csv,79,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/sexos.json,Códigos de sexo y su equivalencia en SDMX,json,76763,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/sexos.json,Códigos de sexo y su equivalencia en SDMX,json,77808,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/territorios.csv,Catálogo de territorios,csv,17024,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/territorios.json,Catálogo de territorios,json,96268,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-condiciones.json,Condiciones de reutilización,json,76612,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-condiciones.txt,Condiciones de reutilización,txt,54804,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/territorios.json,Catálogo de territorios,json,97313,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+condiciones.json,Condiciones de reutilización,json,77658,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+condiciones.txt,Condiciones de reutilización,txt,55502,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 datos/indicadores/aceleradores_millon_sns_siae.csv,Aceleradores lineales por millón de habitantes (hospitales del SNS),csv,50793,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/aceleradores_millon_sns_siae.json,Aceleradores lineales por millón de habitantes (hospitales del SNS),json,66158,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/aceleradores_millon_todos_siae.csv,Aceleradores lineales por millón de habitantes (todos los hospitales),csv,51932,2026-12-11,sanidad,sanidad-aviso-legal
@@ -75,8 +75,8 @@ datos/indicadores/cesareas_todos_siae.csv,"Partos por cesárea (todos los hospit
 datos/indicadores/cesareas_todos_siae.json,"Partos por cesárea (todos los hospitales, número)",json,62267,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/cita_primaria_48h_barometro.csv,"Personas que consiguen cita con su médico de familia en 24 o 48 horas, con número de respuestas",csv,26508,2026-12-08,sanidad,cis-barometro-sanitario
 datos/indicadores/cita_primaria_48h_barometro.json,"Personas que consiguen cita con su médico de familia en 24 o 48 horas, con número de respuestas",json,24075,2026-12-08,sanidad,cis-barometro-sanitario
-datos/indicadores/cita_primaria_48h_inclasns.csv,Personas que consiguen cita con su médico de familia en 24 o 48 horas,csv,33555,2026-12-09,sanidad,cis-barometro-sanitario
-datos/indicadores/cita_primaria_48h_inclasns.json,Personas que consiguen cita con su médico de familia en 24 o 48 horas,json,33694,2026-12-09,sanidad,cis-barometro-sanitario
+datos/indicadores/cita_primaria_48h_inclasns.csv,Personas que consiguen cita con su médico de familia en 24 o 48 horas,csv,33555,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/cita_primaria_48h_inclasns.json,Personas que consiguen cita con su médico de familia en 24 o 48 horas,json,33694,2026-12-17,sanidad,cis-barometro-sanitario
 datos/indicadores/cma_pct_sns_siae.csv,"Cirugía mayor ambulatoria, sin ingreso (hospitales del SNS)",csv,51134,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/cma_pct_sns_siae.json,"Cirugía mayor ambulatoria, sin ingreso (hospitales del SNS)",json,62855,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/cma_pct_todos_siae.csv,"Cirugía mayor ambulatoria, sin ingreso (todos los hospitales)",csv,52286,2026-12-11,sanidad,sanidad-aviso-legal
@@ -208,7 +208,9 @@ datos/indicadores/gasto_corriente_pib_ocde.json,Gasto sanitario sobre el PIB,jso
 datos/indicadores/gasto_farmacia_pct_egsp.csv,Parte del gasto sanitario público que va a recetas de farmacia,csv,114408,2026-12-08,sanidad,sanidad-aviso-legal
 datos/indicadores/gasto_farmacia_pct_egsp.json,Parte del gasto sanitario público que va a recetas de farmacia,json,104860,2026-12-08,sanidad,sanidad-aviso-legal
 datos/indicadores/gasto_hogares_sanidad_persona_inclasns.csv,Gasto de los hogares en sanidad por persona,csv,78835,2026-12-11,sanidad,sanidad-inclasns
-datos/indicadores/gasto_hogares_sanidad_persona_inclasns.json,Gasto de los hogares en sanidad por persona,json,88937,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/gasto_hogares_sanidad_persona_inclasns.json,Gasto de los hogares en sanidad por persona,json,89463,2026-12-11,sanidad,sanidad-inclasns
+datos/indicadores/gasto_hogares_sanidad_persona_ine.csv,"Gasto de los hogares en sanidad por persona, serie homogénea del INE",csv,32446,2026-12-17,ine,ine-cc-by-4.0
+datos/indicadores/gasto_hogares_sanidad_persona_ine.json,"Gasto de los hogares en sanidad por persona, serie homogénea del INE",json,52344,2026-12-17,ine,ine-cc-by-4.0
 datos/indicadores/gasto_hospital_hab_sns_siae.csv,Gasto de los hospitales por habitante (hospitales del SNS),csv,50109,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/gasto_hospital_hab_sns_siae.json,Gasto de los hospitales por habitante (hospitales del SNS),json,66204,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/gasto_hospital_hab_todos_siae.csv,Gasto de los hospitales por habitante (todos los hospitales),csv,51294,2026-12-11,sanidad,sanidad-aviso-legal
@@ -289,8 +291,8 @@ datos/indicadores/intervenciones_sns_siae.csv,Intervenciones quirúrgicas (hospi
 datos/indicadores/intervenciones_sns_siae.json,Intervenciones quirúrgicas (hospitales del SNS),json,66018,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/intervenciones_todos_siae.csv,Intervenciones quirúrgicas (todos los hospitales),csv,54521,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/intervenciones_todos_siae.json,Intervenciones quirúrgicas (todos los hospitales),json,65955,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.csv,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,csv,64768,2026-12-09,sanidad,cis-barometro-sanitario
-datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.json,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,json,62103,2026-12-09,sanidad,cis-barometro-sanitario
+datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.csv,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,csv,67571,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.json,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,json,64441,2026-12-17,sanidad,cis-barometro-sanitario
 datos/indicadores/medicos_112_061_plazas_siap.csv,Plazas de médico en los servicios de urgencias y emergencias 112/061,csv,64171,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/medicos_112_061_plazas_siap.json,Plazas de médico en los servicios de urgencias y emergencias 112/061,json,61058,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/medicos_eap_plazas_siap.csv,Plazas de médico en los equipos de atención primaria (familia y pediatría),csv,93199,2026-12-11,sanidad,sanidad-aviso-legal
@@ -377,8 +379,8 @@ datos/indicadores/quirofanos_sns_siae.csv,Quirófanos (hospitales del SNS),csv,4
 datos/indicadores/quirofanos_sns_siae.json,Quirófanos (hospitales del SNS),json,62631,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/quirofanos_todos_siae.csv,Quirófanos (todos los hospitales),csv,49113,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/quirofanos_todos_siae.json,Quirófanos (todos los hospitales),json,62559,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/satisfaccion_sistema_inclasns.csv,Satisfacción con el sistema sanitario público,csv,174164,2026-12-09,sanidad,cis-barometro-sanitario
-datos/indicadores/satisfaccion_sistema_inclasns.json,Satisfacción con el sistema sanitario público,json,160657,2026-12-09,sanidad,cis-barometro-sanitario
+datos/indicadores/satisfaccion_sistema_inclasns.csv,Satisfacción con el sistema sanitario público,csv,174164,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/satisfaccion_sistema_inclasns.json,Satisfacción con el sistema sanitario público,json,160657,2026-12-17,sanidad,cis-barometro-sanitario
 datos/indicadores/sesiones_hospital_dia_sns_siae.csv,Sesiones de hospital de día (hospitales del SNS),csv,60494,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/sesiones_hospital_dia_sns_siae.json,Sesiones de hospital de día (hospitales del SNS),json,67526,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/sesiones_hospital_dia_todos_siae.csv,Sesiones de hospital de día (todos los hospitales),csv,61656,2026-12-11,sanidad,sanidad-aviso-legal
@@ -415,21 +417,21 @@ datos/indicadores/urgencias_todos_siae.csv,Urgencias atendidas en el hospital (t
 datos/indicadores/urgencias_todos_siae.json,Urgencias atendidas en el hospital (todos los hospitales),json,63747,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/vida_saludable_nacer_inclasns.csv,Años de vida saludable al nacer,csv,229429,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/vida_saludable_nacer_inclasns.json,Años de vida saludable al nacer,json,253886,2026-12-11,sanidad,sanidad-inclasns
-datos/observaciones.csv,Observaciones publicadas,csv,12949078,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-AN.json,Andalucía,json,391410,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-AR.json,Aragón,json,391340,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-AS.json,Principado de Asturias,json,391416,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-CB.json,Cantabria,json,391286,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-CL.json,Castilla y León,json,391376,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-CM.json,Castilla-La Mancha,json,391403,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-CN.json,Canarias,json,391344,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-CT.json,Cataluña,json,391382,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-EX.json,Extremadura,json,391329,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-GA.json,Galicia,json,391328,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-IB.json,Illes Balears,json,391370,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-MC.json,Región de Murcia,json,391415,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-MD.json,Comunidad de Madrid,json,391425,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-NC.json,Comunidad Foral de Navarra,json,391374,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-PV.json,País Vasco,json,391354,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-RI.json,La Rioja,json,391260,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-territorios/ES-VC.json,Comunitat Valenciana,json,391417,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+datos/observaciones.csv,Observaciones publicadas,csv,12979362,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-AN.json,Andalucía,json,394138,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-AR.json,Aragón,json,394067,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-AS.json,Principado de Asturias,json,394143,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-CB.json,Cantabria,json,394013,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-CL.json,Castilla y León,json,394103,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-CM.json,Castilla-La Mancha,json,394131,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-CN.json,Canarias,json,394072,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-CT.json,Cataluña,json,394110,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-EX.json,Extremadura,json,394057,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-GA.json,Galicia,json,394055,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-IB.json,Illes Balears,json,394098,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-MC.json,Región de Murcia,json,394143,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-MD.json,Comunidad de Madrid,json,394152,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-NC.json,Comunidad Foral de Navarra,json,394101,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-PV.json,País Vasco,json,394081,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-RI.json,La Rioja,json,393987,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+territorios/ES-VC.json,Comunitat Valenciana,json,394145,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
