@@ -1,7 +1,9 @@
-{"esquema":"1.0","fecha_exportacion":"2026-12-16T19:07:16.842535+00:00",
+{"esquema":"1.0","fecha_exportacion":"2026-12-17T07:29:41.408823+00:00",
 "conjuntos":[
-{"conjunto_id":"eurostat.mortalidad_ajustada","fecha_actualizacion_fuente":"2026-03-13","fecha_ultima_comprobacion":"2026-12-16T04:54:52.119586+00:00","fecha_ultima_carga":"2026-12-07T08:00:58.527926+00:00"},
-{"conjunto_id":"eurostat.sin_atencion_lista_espera","fecha_actualizacion_fuente":"2026-10-20","fecha_ultima_comprobacion":"2026-12-16T04:54:53.111660+00:00","fecha_ultima_carga":"2026-12-07T10:18:48.329711+00:00"},
+{"conjunto_id":"eurostat.mortalidad_ajustada","fecha_actualizacion_fuente":"2026-03-13","fecha_ultima_comprobacion":"2026-12-17T07:25:49.825424+00:00","fecha_ultima_carga":"2026-12-07T08:00:58.527926+00:00"},
+{"conjunto_id":"eurostat.sin_atencion_coste","fecha_actualizacion_fuente":"2026-10-20","fecha_ultima_comprobacion":"2026-12-17T07:25:51.754087+00:00","fecha_ultima_carga":"2026-12-17T07:25:51.754087+00:00"},
+{"conjunto_id":"eurostat.sin_atencion_distancia","fecha_actualizacion_fuente":"2026-10-20","fecha_ultima_comprobacion":"2026-12-17T07:25:54.526400+00:00","fecha_ultima_carga":"2026-12-17T07:25:54.526400+00:00"},
+{"conjunto_id":"eurostat.sin_atencion_lista_espera","fecha_actualizacion_fuente":"2026-10-20","fecha_ultima_comprobacion":"2026-12-17T07:25:50.970133+00:00","fecha_ultima_carga":"2026-12-07T10:18:48.329711+00:00"},
 {"conjunto_id":"ine.esperanza_vida_65","fecha_actualizacion_fuente":"2026-11-18","fecha_ultima_comprobacion":"2026-12-16T18:58:38.035397+00:00","fecha_ultima_carga":"2026-12-07T08:13:31.106354+00:00"},
 {"conjunto_id":"ine.esperanza_vida_nacer","fecha_actualizacion_fuente":"2026-11-18","fecha_ultima_comprobacion":"2026-12-16T18:58:34.043084+00:00","fecha_ultima_carga":"2026-12-07T08:12:54.306290+00:00"},
 {"conjunto_id":"ine.indice_envejecimiento","fecha_actualizacion_fuente":"2026-11-24","fecha_ultima_comprobacion":"2026-12-16T19:01:09.191585+00:00","fecha_ultima_carga":"2026-12-07T08:29:52.830332+00:00"},
