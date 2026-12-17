@@ -120,7 +120,7 @@ Instituto Nacional de Estadística (INE) · Encuesta de Presupuestos Familiares.
 Licencia: Creative Commons Reconocimiento 4.0 (CC BY 4.0), con condiciones propias del INE (https://www.ine.es/dyngs/AYU/index.htm?cid=125)
 Atribución: Elaboración propia con datos extraídos del sitio web del INE: www.ine.es
 Cita: Fuente: Sitio web del INE: www.ine.es
-Última actualización de la fuente: 2026-11-05
+Última actualización de la fuente: 2026-06-25
 Citar la fuente. Mencionar la fecha de la última actualización. No sugerir que el INE participa, patrocina o apoya la reutilización. Solo cubre la información cuya fuente original es el propio INE.
 
 Instituto Nacional de Estadística (INE) · Indicadores Demográficos Básicos. Índice de envejecimiento (tabla 1452)
@@ -454,6 +454,42 @@ Ministerio de Sanidad · Sistema de Información de Atención Primaria (SIAP), p
 Licencia: Aviso legal de sanidad.gob.es (condiciones propias de reutilización) (https://www.sanidad.gob.es/avisoLegal/home.htm)
 Atribución: Fuente: Ministerio de Sanidad.
 Cita: Fuente: Ministerio de Sanidad. Sistema de Información de Atención Primaria (SIAP), profesionales de los servicios de urgencias y emergencias 112/061.
+Reutilización autorizada para usos comerciales y no comerciales. Citar la fuente y la fecha de la última actualización. No desnaturalizar el contenido. No usar logotipos ni marcas. No dar a entender que el Ministerio autoriza el enlace. Cubre todos los subdominios de sanidad.gob.es (INCLASNS y la Consulta Interactiva incluidos).
+
+Ministerio de Sanidad · SIAP, actividad ordinaria de los equipos de atención primaria por profesional
+Licencia: Aviso legal de sanidad.gob.es (condiciones propias de reutilización) (https://www.sanidad.gob.es/avisoLegal/home.htm)
+Atribución: Fuente: Ministerio de Sanidad.
+Cita: Fuente: Ministerio de Sanidad. SIAP, actividad ordinaria de los equipos de atención primaria por profesional.
+Reutilización autorizada para usos comerciales y no comerciales. Citar la fuente y la fecha de la última actualización. No desnaturalizar el contenido. No usar logotipos ni marcas. No dar a entender que el Ministerio autoriza el enlace. Cubre todos los subdominios de sanidad.gob.es (INCLASNS y la Consulta Interactiva incluidos).
+
+Ministerio de Sanidad · SIAP, actividad ordinaria de los equipos de atención primaria por lugar de la consulta
+Licencia: Aviso legal de sanidad.gob.es (condiciones propias de reutilización) (https://www.sanidad.gob.es/avisoLegal/home.htm)
+Atribución: Fuente: Ministerio de Sanidad.
+Cita: Fuente: Ministerio de Sanidad. SIAP, actividad ordinaria de los equipos de atención primaria por lugar de la consulta.
+Reutilización autorizada para usos comerciales y no comerciales. Citar la fuente y la fecha de la última actualización. No desnaturalizar el contenido. No usar logotipos ni marcas. No dar a entender que el Ministerio autoriza el enlace. Cubre todos los subdominios de sanidad.gob.es (INCLASNS y la Consulta Interactiva incluidos).
+
+Ministerio de Sanidad · SIAP, centros de atención primaria
+Licencia: Aviso legal de sanidad.gob.es (condiciones propias de reutilización) (https://www.sanidad.gob.es/avisoLegal/home.htm)
+Atribución: Fuente: Ministerio de Sanidad.
+Cita: Fuente: Ministerio de Sanidad. SIAP, centros de atención primaria.
+Reutilización autorizada para usos comerciales y no comerciales. Citar la fuente y la fecha de la última actualización. No desnaturalizar el contenido. No usar logotipos ni marcas. No dar a entender que el Ministerio autoriza el enlace. Cubre todos los subdominios de sanidad.gob.es (INCLASNS y la Consulta Interactiva incluidos).
+
+Ministerio de Sanidad · SIAP, plazas por modalidad asistencial
+Licencia: Aviso legal de sanidad.gob.es (condiciones propias de reutilización) (https://www.sanidad.gob.es/avisoLegal/home.htm)
+Atribución: Fuente: Ministerio de Sanidad.
+Cita: Fuente: Ministerio de Sanidad. SIAP, plazas por modalidad asistencial.
+Reutilización autorizada para usos comerciales y no comerciales. Citar la fuente y la fecha de la última actualización. No desnaturalizar el contenido. No usar logotipos ni marcas. No dar a entender que el Ministerio autoriza el enlace. Cubre todos los subdominios de sanidad.gob.es (INCLASNS y la Consulta Interactiva incluidos).
+
+Ministerio de Sanidad · SIAP, población asignada a los equipos de atención primaria
+Licencia: Aviso legal de sanidad.gob.es (condiciones propias de reutilización) (https://www.sanidad.gob.es/avisoLegal/home.htm)
+Atribución: Fuente: Ministerio de Sanidad.
+Cita: Fuente: Ministerio de Sanidad. SIAP, población asignada a los equipos de atención primaria.
+Reutilización autorizada para usos comerciales y no comerciales. Citar la fuente y la fecha de la última actualización. No desnaturalizar el contenido. No usar logotipos ni marcas. No dar a entender que el Ministerio autoriza el enlace. Cubre todos los subdominios de sanidad.gob.es (INCLASNS y la Consulta Interactiva incluidos).
+
+Ministerio de Sanidad · SIAP, población asignada a los equipos de atención primaria por grandes grupos de edad
+Licencia: Aviso legal de sanidad.gob.es (condiciones propias de reutilización) (https://www.sanidad.gob.es/avisoLegal/home.htm)
+Atribución: Fuente: Ministerio de Sanidad.
+Cita: Fuente: Ministerio de Sanidad. SIAP, población asignada a los equipos de atención primaria por grandes grupos de edad.
 Reutilización autorizada para usos comerciales y no comerciales. Citar la fuente y la fecha de la última actualización. No desnaturalizar el contenido. No usar logotipos ni marcas. No dar a entender que el Ministerio autoriza el enlace. Cubre todos los subdominios de sanidad.gob.es (INCLASNS y la Consulta Interactiva incluidos).
 
 Ministerio de Sanidad · Sistema de Información de Atención Primaria (SIAP), profesionales de los equipos de atención primaria
