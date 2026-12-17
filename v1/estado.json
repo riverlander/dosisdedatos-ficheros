@@ -1,8 +1,8 @@
-{"esquema":"1.0","fecha_exportacion":"2026-12-17T08:26:52.115308+00:00",
+{"esquema":"1.0","fecha_exportacion":"2026-12-17T09:36:15.422090+00:00",
 "conjuntos":[
-{"conjunto_id":"eurostat.mortalidad_ajustada","fecha_actualizacion_fuente":"2026-03-13","fecha_ultima_comprobacion":"2026-12-17T08:22:15.574248+00:00","fecha_ultima_carga":"2026-12-07T08:00:58.527926+00:00"},
-{"conjunto_id":"eurostat.sin_atencion_coste","fecha_actualizacion_fuente":"2026-10-20","fecha_ultima_comprobacion":"2026-12-17T08:22:18.169391+00:00","fecha_ultima_carga":"2026-12-17T07:25:51.754087+00:00"},
-{"conjunto_id":"eurostat.sin_atencion_lista_espera","fecha_actualizacion_fuente":"2026-10-20","fecha_ultima_comprobacion":"2026-12-17T08:22:17.320781+00:00","fecha_ultima_carga":"2026-12-07T10:18:48.329711+00:00"},
+{"conjunto_id":"eurostat.mortalidad_ajustada","fecha_actualizacion_fuente":"2026-03-13","fecha_ultima_comprobacion":"2026-12-17T09:30:23.794502+00:00","fecha_ultima_carga":"2026-12-07T08:00:58.527926+00:00"},
+{"conjunto_id":"eurostat.sin_atencion_coste","fecha_actualizacion_fuente":"2026-10-20","fecha_ultima_comprobacion":"2026-12-17T09:30:25.677812+00:00","fecha_ultima_carga":"2026-12-17T07:25:51.754087+00:00"},
+{"conjunto_id":"eurostat.sin_atencion_lista_espera","fecha_actualizacion_fuente":"2026-10-20","fecha_ultima_comprobacion":"2026-12-17T09:30:25.012836+00:00","fecha_ultima_carga":"2026-12-07T10:18:48.329711+00:00"},
 {"conjunto_id":"ine.esperanza_vida_65","fecha_actualizacion_fuente":"2026-11-18","fecha_ultima_comprobacion":"2026-12-17T07:50:35.406244+00:00","fecha_ultima_carga":"2026-12-07T08:13:31.106354+00:00"},
 {"conjunto_id":"ine.esperanza_vida_nacer","fecha_actualizacion_fuente":"2026-11-18","fecha_ultima_comprobacion":"2026-12-17T07:50:31.463383+00:00","fecha_ultima_carga":"2026-12-07T08:12:54.306290+00:00"},
 {"conjunto_id":"ine.gasto_hogares_sanidad","fecha_actualizacion_fuente":"2026-11-05","fecha_ultima_comprobacion":"2026-12-17T07:55:27.006973+00:00","fecha_ultima_carga":"2026-12-17T07:55:27.006973+00:00"},

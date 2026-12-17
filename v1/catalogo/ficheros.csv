@@ -4,8 +4,8 @@ catalogo/edades.csv,Códigos de edad,csv,438,2026-12-17,eurostat+ine+ocde+sanida
 catalogo/edades.json,Códigos de edad,json,77202,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.csv,"Fuentes, conjuntos y licencias",csv,59055,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.json,"Fuentes, conjuntos y licencias",json,75982,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.csv,Catálogo de indicadores,csv,634151,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.json,Catálogo de indicadores,json,707102,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.csv,Catálogo de indicadores,csv,636393,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.json,Catálogo de indicadores,json,709340,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/periodos.csv,Periodos de los datos publicados,csv,3138,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.csv,Códigos de sexo y su equivalencia en SDMX,csv,79,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.json,Códigos de sexo y su equivalencia en SDMX,json,76133,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
@@ -210,7 +210,7 @@ datos/indicadores/gasto_farmacia_pct_egsp.json,Parte del gasto sanitario públic
 datos/indicadores/gasto_hogares_sanidad_persona_inclasns.csv,Gasto de los hogares en sanidad por persona,csv,78835,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/gasto_hogares_sanidad_persona_inclasns.json,Gasto de los hogares en sanidad por persona,json,89463,2026-12-11,sanidad,sanidad-inclasns
 datos/indicadores/gasto_hogares_sanidad_persona_ine.csv,"Gasto de los hogares en sanidad por persona, serie homogénea del INE",csv,32446,2026-12-17,ine,ine-cc-by-4.0
-datos/indicadores/gasto_hogares_sanidad_persona_ine.json,"Gasto de los hogares en sanidad por persona, serie homogénea del INE",json,52344,2026-12-17,ine,ine-cc-by-4.0
+datos/indicadores/gasto_hogares_sanidad_persona_ine.json,"Gasto de los hogares en sanidad por persona, serie homogénea del INE",json,52418,2026-12-17,ine,ine-cc-by-4.0
 datos/indicadores/gasto_hospital_hab_sns_siae.csv,Gasto de los hospitales por habitante (hospitales del SNS),csv,50109,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/gasto_hospital_hab_sns_siae.json,Gasto de los hospitales por habitante (hospitales del SNS),json,66204,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/gasto_hospital_hab_todos_siae.csv,Gasto de los hospitales por habitante (todos los hospitales),csv,51294,2026-12-11,sanidad,sanidad-aviso-legal
@@ -292,7 +292,7 @@ datos/indicadores/intervenciones_sns_siae.json,Intervenciones quirúrgicas (hosp
 datos/indicadores/intervenciones_todos_siae.csv,Intervenciones quirúrgicas (todos los hospitales),csv,54521,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/intervenciones_todos_siae.json,Intervenciones quirúrgicas (todos los hospitales),json,65955,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.csv,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,csv,67571,2026-12-17,sanidad,cis-barometro-sanitario
-datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.json,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,json,64441,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.json,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,json,65549,2026-12-17,sanidad,cis-barometro-sanitario
 datos/indicadores/medicos_112_061_plazas_siap.csv,Plazas de médico en los servicios de urgencias y emergencias 112/061,csv,64171,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/medicos_112_061_plazas_siap.json,Plazas de médico en los servicios de urgencias y emergencias 112/061,json,61058,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/medicos_eap_plazas_siap.csv,Plazas de médico en los equipos de atención primaria (familia y pediatría),csv,93199,2026-12-11,sanidad,sanidad-aviso-legal
@@ -386,9 +386,9 @@ datos/indicadores/sesiones_hospital_dia_sns_siae.json,Sesiones de hospital de d�
 datos/indicadores/sesiones_hospital_dia_todos_siae.csv,Sesiones de hospital de día (todos los hospitales),csv,61656,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/sesiones_hospital_dia_todos_siae.json,Sesiones de hospital de día (todos los hospitales),json,67379,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/sin_atencion_por_coste_eurostat.csv,Personas que se quedaron sin atención médica por no poder pagarla,csv,29022,2026-12-17,eurostat,eurostat-reutilizacion
-datos/indicadores/sin_atencion_por_coste_eurostat.json,Personas que se quedaron sin atención médica por no poder pagarla,json,26273,2026-12-17,eurostat,eurostat-reutilizacion
+datos/indicadores/sin_atencion_por_coste_eurostat.json,Personas que se quedaron sin atención médica por no poder pagarla,json,26791,2026-12-17,eurostat,eurostat-reutilizacion
 datos/indicadores/sin_atencion_por_lista_espera_eurostat.csv,Personas que se quedaron sin atención médica por lista de espera,csv,28870,2026-12-07,eurostat,eurostat-reutilizacion
-datos/indicadores/sin_atencion_por_lista_espera_eurostat.json,Personas que se quedaron sin atención médica por lista de espera,json,26029,2026-12-07,eurostat,eurostat-reutilizacion
+datos/indicadores/sin_atencion_por_lista_espera_eurostat.json,Personas que se quedaron sin atención médica por lista de espera,json,26567,2026-12-07,eurostat,eurostat-reutilizacion
 datos/indicadores/urgencias_1000_sns_siae.csv,Urgencias atendidas en el hospital por 1.000 habitantes (hospitales del SNS),csv,53698,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_1000_sns_siae.json,Urgencias atendidas en el hospital por 1.000 habitantes (hospitales del SNS),json,65594,2026-12-11,sanidad,sanidad-aviso-legal
 datos/indicadores/urgencias_1000_todos_siae.csv,Urgencias atendidas en el hospital por 1.000 habitantes (todos los hospitales),csv,54838,2026-12-11,sanidad,sanidad-aviso-legal
