@@ -1,491 +1,491 @@
 ruta,nombre,formato,bytes,fecha,fuente,licencia
-LEEME.txt,Léeme: cómo reutilizar estos ficheros,txt,4499,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+LEEME.txt,Léeme: cómo reutilizar estos ficheros,txt,5888,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/edades.csv,Códigos de edad,csv,438,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/edades.json,Códigos de edad,json,84089,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.csv,"Fuentes, conjuntos y licencias",csv,64160,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/fuentes.json,"Fuentes, conjuntos y licencias",json,82875,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.csv,Catálogo de indicadores,csv,774054,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-catalogo/indicadores.json,Catálogo de indicadores,json,859790,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.csv,Catálogo de indicadores,csv,775275,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+catalogo/indicadores.json,Catálogo de indicadores,json,861011,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/periodos.csv,Periodos de los datos publicados,csv,3138,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.csv,Códigos de sexo y su equivalencia en SDMX,csv,79,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/sexos.json,Códigos de sexo y su equivalencia en SDMX,json,83020,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/territorios.csv,Catálogo de territorios,csv,17024,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 catalogo/territorios.json,Catálogo de territorios,json,102525,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 condiciones.json,Condiciones de reutilización,json,82875,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-condiciones.txt,Condiciones de reutilización,txt,58706,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
-datos/indicadores/aceleradores_millon_sns_siae.csv,Aceleradores lineales por millón de habitantes (hospitales del SNS),csv,50793,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/aceleradores_millon_sns_siae.json,Aceleradores lineales por millón de habitantes (hospitales del SNS),json,66158,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/aceleradores_millon_todos_siae.csv,Aceleradores lineales por millón de habitantes (todos los hospitales),csv,51932,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/aceleradores_millon_todos_siae.json,Aceleradores lineales por millón de habitantes (todos los hospitales),json,65910,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_1000_sns_siae.csv,Altas de hospitalización por 1.000 habitantes (hospitales del SNS),csv,54326,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_1000_sns_siae.json,Altas de hospitalización por 1.000 habitantes (hospitales del SNS),json,63637,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_1000_todos_siae.csv,Altas de hospitalización por 1.000 habitantes (todos los hospitales),csv,55627,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_1000_todos_siae.json,Altas de hospitalización por 1.000 habitantes (todos los hospitales),json,63667,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_agudos_1997_sns_siae.csv,"Altas de hospitalización, serie desde 1997 (hospitales de agudos del SNS)",csv,123428,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_agudos_1997_sns_siae.json,"Altas de hospitalización, serie desde 1997 (hospitales de agudos del SNS)",json,120442,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_agudos_1997_todos_siae.csv,"Altas de hospitalización, serie desde 1997 (todos los hospitales de agudos)",csv,125601,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_agudos_1997_todos_siae.json,"Altas de hospitalización, serie desde 1997 (todos los hospitales de agudos)",json,121122,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_financiacion_publica_sns_siae.csv,Altas de hospitalización con financiación pública (hospitales del SNS),csv,54514,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_financiacion_publica_sns_siae.json,Altas de hospitalización con financiación pública (hospitales del SNS),json,68742,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_financiacion_publica_todos_siae.csv,Altas de hospitalización con financiación pública (todos los hospitales),csv,55660,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_financiacion_publica_todos_siae.json,Altas de hospitalización con financiación pública (todos los hospitales),json,68983,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_financiacion_total_sns_siae.csv,"Altas de hospitalización, total de la tabla de financiación (hospitales del SNS)",csv,53948,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_financiacion_total_sns_siae.json,"Altas de hospitalización, total de la tabla de financiación (hospitales del SNS)",json,68110,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_financiacion_total_todos_siae.csv,"Altas de hospitalización, total de la tabla de financiación (todos los hospitales)",csv,55106,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_financiacion_total_todos_siae.json,"Altas de hospitalización, total de la tabla de financiación (todos los hospitales)",json,68363,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_hospital_publico_grd.csv,Hospitalizaciones en hospitales públicos,csv,353530,2026-12-09,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_hospital_publico_grd.json,Hospitalizaciones en hospitales públicos,json,353240,2026-12-09,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_sns_siae.csv,Altas de hospitalización (hospitales del SNS),csv,53093,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_sns_siae.json,Altas de hospitalización (hospitales del SNS),json,62127,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_todos_siae.csv,Altas de hospitalización (todos los hospitales),csv,54251,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/altas_todos_siae.json,Altas de hospitalización (todos los hospitales),json,62014,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_1000_ocde.csv,Camas de hospital,csv,933834,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/camas_1000_ocde.json,Camas de hospital,json,277346,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/camas_funcionamiento_1000_inclasns.csv,"Camas en funcionamiento por 1.000 habitantes, todos los hospitales (INCLASNS)",csv,121917,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/camas_funcionamiento_1000_inclasns.json,"Camas en funcionamiento por 1.000 habitantes, todos los hospitales (INCLASNS)",json,135884,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/camas_funcionamiento_1000_sns_siae.csv,Camas en funcionamiento por 1.000 habitantes (hospitales del SNS),csv,52541,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_1000_sns_siae.json,Camas en funcionamiento por 1.000 habitantes (hospitales del SNS),json,67433,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_1000_todos_siae.csv,Camas en funcionamiento por 1.000 habitantes (todos los hospitales),csv,53698,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_1000_todos_siae.json,Camas en funcionamiento por 1.000 habitantes (todos los hospitales),json,67319,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_agudos_1997_sns_siae.csv,"Camas en funcionamiento, serie desde 1997 (hospitales de agudos del SNS)",csv,130533,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_agudos_1997_sns_siae.json,"Camas en funcionamiento, serie desde 1997 (hospitales de agudos del SNS)",json,127557,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_agudos_1997_todos_siae.csv,"Camas en funcionamiento, serie desde 1997 (todos los hospitales de agudos)",csv,132717,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_agudos_1997_todos_siae.json,"Camas en funcionamiento, serie desde 1997 (todos los hospitales de agudos)",json,128248,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_sns_pct_inclasns.csv,Parte de las camas en funcionamiento que está en hospitales del SNS (INCLASNS),csv,123513,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/camas_funcionamiento_sns_pct_inclasns.json,Parte de las camas en funcionamiento que está en hospitales del SNS (INCLASNS),json,137699,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/camas_funcionamiento_sns_siae.csv,Camas en funcionamiento (hospitales del SNS),csv,51220,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_sns_siae.json,Camas en funcionamiento (hospitales del SNS),json,65912,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_todos_siae.csv,Camas en funcionamiento (todos los hospitales),csv,52375,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_funcionamiento_todos_siae.json,Camas en funcionamiento (todos los hospitales),json,65796,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_instaladas_sns_siae.csv,Camas instaladas (hospitales del SNS),csv,50089,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_instaladas_sns_siae.json,Camas instaladas (hospitales del SNS),json,64804,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_instaladas_todos_siae.csv,Camas instaladas (todos los hospitales),csv,51241,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/camas_instaladas_todos_siae.json,Camas instaladas (todos los hospitales),json,64685,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/centros_salud_siap.csv,Centros de salud,csv,61853,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/centros_salud_siap.json,Centros de salud,json,89135,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_pct_privados_siae.csv,Partos por cesárea (hospitales privados fuera del SNS),csv,51126,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_pct_privados_siae.json,Partos por cesárea (hospitales privados fuera del SNS),json,61883,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_pct_sns_siae.csv,Partos por cesárea (hospitales del SNS),csv,52561,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_pct_sns_siae.json,Partos por cesárea (hospitales del SNS),json,63794,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_pct_todos_siae.csv,Partos por cesárea (todos los hospitales),csv,53690,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_pct_todos_siae.json,Partos por cesárea (todos los hospitales),json,63652,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_privados_siae.csv,"Partos por cesárea (hospitales privados fuera del SNS, número)",csv,49601,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_privados_siae.json,"Partos por cesárea (hospitales privados fuera del SNS, número)",json,60474,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_sns_siae.csv,"Partos por cesárea (hospitales del SNS, número)",csv,51151,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_sns_siae.json,"Partos por cesárea (hospitales del SNS, número)",json,62356,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_todos_siae.csv,"Partos por cesárea (todos los hospitales, número)",csv,52333,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cesareas_todos_siae.json,"Partos por cesárea (todos los hospitales, número)",json,62267,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cita_primaria_48h_barometro.csv,"Personas que consiguen cita con su médico de familia en 24 o 48 horas, con número de respuestas",csv,26508,2026-12-08,sanidad,cis-barometro-sanitario
-datos/indicadores/cita_primaria_48h_barometro.json,"Personas que consiguen cita con su médico de familia en 24 o 48 horas, con número de respuestas",json,24075,2026-12-08,sanidad,cis-barometro-sanitario
-datos/indicadores/cita_primaria_48h_inclasns.csv,Personas que consiguen cita con su médico de familia en 24 o 48 horas,csv,33555,2026-12-17,sanidad,cis-barometro-sanitario
-datos/indicadores/cita_primaria_48h_inclasns.json,Personas que consiguen cita con su médico de familia en 24 o 48 horas,json,33694,2026-12-17,sanidad,cis-barometro-sanitario
-datos/indicadores/cma_pct_sns_siae.csv,"Cirugía mayor ambulatoria, sin ingreso (hospitales del SNS)",csv,51134,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cma_pct_sns_siae.json,"Cirugía mayor ambulatoria, sin ingreso (hospitales del SNS)",json,62855,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cma_pct_todos_siae.csv,"Cirugía mayor ambulatoria, sin ingreso (todos los hospitales)",csv,52286,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/cma_pct_todos_siae.json,"Cirugía mayor ambulatoria, sin ingreso (todos los hospitales)",json,62736,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/compras_farmacia_hospital_sns_siae.csv,Compras de farmacia de los hospitales (hospitales del SNS),csv,52869,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/compras_farmacia_hospital_sns_siae.json,Compras de farmacia de los hospitales (hospitales del SNS),json,69161,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/compras_farmacia_hospital_todos_siae.csv,Compras de farmacia de los hospitales (todos los hospitales),csv,54017,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/compras_farmacia_hospital_todos_siae.json,Compras de farmacia de los hospitales (todos los hospitales),json,69038,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_1000_sns_siae.csv,Consultas de especialista en el hospital por 1.000 habitantes (hospitales del SNS),csv,53987,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_1000_sns_siae.json,Consultas de especialista en el hospital por 1.000 habitantes (hospitales del SNS),json,65581,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_1000_todos_siae.csv,Consultas de especialista en el hospital por 1.000 habitantes (todos los hospitales),csv,55119,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_1000_todos_siae.json,Consultas de especialista en el hospital por 1.000 habitantes (todos los hospitales),json,65442,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_domicilio_enfermeria_siap.csv,Consultas de enfermería en el domicilio,csv,78933,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_domicilio_enfermeria_siap.json,Consultas de enfermería en el domicilio,json,85155,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_domicilio_medicina_familia_siap.csv,Consultas de medicina de familia en el domicilio,csv,80893,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_domicilio_medicina_familia_siap.json,Consultas de medicina de familia en el domicilio,json,87395,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_enfermeria_primaria_inclasns.csv,Consultas de enfermería de atención primaria por persona y año (INCLASNS),csv,210089,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/consultas_enfermeria_primaria_inclasns.json,Consultas de enfermería de atención primaria por persona y año (INCLASNS),json,232874,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/consultas_enfermeria_siap.csv,Consultas de enfermería en atención primaria,csv,72564,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_enfermeria_siap.json,Consultas de enfermería en atención primaria,json,82854,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_financiacion_publica_sns_siae.csv,Consultas de especialista en el hospital con financiación pública (hospitales del SNS),csv,56014,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_financiacion_publica_sns_siae.json,Consultas de especialista en el hospital con financiación pública (hospitales del SNS),json,70286,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_financiacion_publica_todos_siae.csv,Consultas de especialista en el hospital con financiación pública (todos los hospitales),csv,57163,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_financiacion_publica_todos_siae.json,Consultas de especialista en el hospital con financiación pública (todos los hospitales),json,70164,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_financiacion_total_sns_siae.csv,"Consultas de especialista en el hospital, total de la tabla de financiación (hospitales del SNS)",csv,55445,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_financiacion_total_sns_siae.json,"Consultas de especialista en el hospital, total de la tabla de financiación (hospitales del SNS)",json,69651,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_financiacion_total_todos_siae.csv,"Consultas de especialista en el hospital, total de la tabla de financiación (todos los hospitales)",csv,56614,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_financiacion_total_todos_siae.json,"Consultas de especialista en el hospital, total de la tabla de financiación (todos los hospitales)",json,69549,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_medicas_hab_ocde.csv,Consultas médicas por habitante,csv,145267,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/consultas_medicas_hab_ocde.json,Consultas médicas por habitante,json,48656,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/consultas_medicina_familia_siap.csv,Consultas de medicina de familia en atención primaria,csv,74765,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_medicina_familia_siap.json,Consultas de medicina de familia en atención primaria,json,84018,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_medicina_primaria_inclasns.csv,Consultas al médico de atención primaria por persona y año,csv,207232,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/consultas_medicina_primaria_inclasns.json,Consultas al médico de atención primaria por persona y año,json,229984,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/consultas_no_presenciales_enfermeria_siap.csv,Consultas no presenciales de enfermería,csv,26169,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_no_presenciales_enfermeria_siap.json,Consultas no presenciales de enfermería,json,31197,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_no_presenciales_medicina_familia_siap.csv,Consultas no presenciales de medicina de familia,csv,26933,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_no_presenciales_medicina_familia_siap.json,Consultas no presenciales de medicina de familia,json,31887,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_no_presenciales_pediatria_siap.csv,Consultas no presenciales de pediatría,csv,26012,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_no_presenciales_pediatria_siap.json,Consultas no presenciales de pediatría,json,30865,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_pediatria_siap.csv,Consultas de pediatría en atención primaria,csv,71969,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_pediatria_siap.json,Consultas de pediatría en atención primaria,json,81345,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_sns_siae.csv,Consultas de especialista en el hospital (hospitales del SNS),csv,52595,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_sns_siae.json,Consultas de especialista en el hospital (hospitales del SNS),json,63923,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_telematicas_sns_siae.csv,Consultas telemáticas (hospitales del SNS),csv,14938,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_telematicas_sns_siae.json,Consultas telemáticas (hospitales del SNS),json,21037,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_telematicas_todos_siae.csv,Consultas telemáticas (todos los hospitales),csv,15255,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_telematicas_todos_siae.json,Consultas telemáticas (todos los hospitales),json,20545,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_todos_siae.csv,Consultas de especialista en el hospital (todos los hospitales),csv,53764,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultas_todos_siae.json,Consultas de especialista en el hospital (todos los hospitales),json,63821,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/consultorios_locales_siap.csv,Consultorios locales,csv,64976,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/consultorios_locales_siap.json,Consultorios locales,json,92421,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/coste_medio_hospital_publico_grd.csv,Coste medio estimado de una hospitalización en hospitales públicos,csv,366378,2026-12-09,sanidad,sanidad-aviso-legal
-datos/indicadores/coste_medio_hospital_publico_grd.json,Coste medio estimado de una hospitalización en hospitales públicos,json,367139,2026-12-09,sanidad,sanidad-aviso-legal
-datos/indicadores/demandas_112_061_1000_inclasns.csv,"Llamadas y avisos sanitarios al 112 y al 061, por 1.000 personas asignadas",csv,57732,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/demandas_112_061_1000_inclasns.json,"Llamadas y avisos sanitarios al 112 y al 061, por 1.000 personas asignadas",json,68032,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/enfermeras_ejercicio_1000_ocde.csv,Enfermeras en ejercicio,csv,591644,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/enfermeras_ejercicio_1000_ocde.json,Enfermeras en ejercicio,json,197579,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/enfermeria_112_061_plazas_siap.csv,Plazas de enfermería en los servicios de urgencias y emergencias 112/061,csv,64976,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/enfermeria_112_061_plazas_siap.json,Plazas de enfermería en los servicios de urgencias y emergencias 112/061,json,61886,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/enfermeria_especializada_1000_inclasns.csv,Enfermería de atención especializada por 1.000 habitantes (centros públicos y privados),csv,124251,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/enfermeria_especializada_1000_inclasns.json,Enfermería de atención especializada por 1.000 habitantes (centros públicos y privados),json,138711,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/enfermeria_especializada_sns_pct_inclasns.csv,Parte de la enfermería de atención especializada que trabaja en centros del SNS,csv,125813,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/enfermeria_especializada_sns_pct_inclasns.json,Parte de la enfermería de atención especializada que trabaja en centros del SNS,json,140180,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/enfermeria_hospital_sns_siae.csv,Enfermería de los hospitales del SNS (personas),csv,59791,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/enfermeria_hospital_sns_siae.json,Enfermería de los hospitales del SNS (personas),json,65731,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/enfermeria_hospital_todos_siae.csv,Enfermería de todos los hospitales (personas),csv,51821,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/enfermeria_hospital_todos_siae.json,Enfermería de todos los hospitales (personas),json,65972,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/enfermeria_plazas_siap.csv,Plazas de enfermería en los equipos de atención primaria,csv,92747,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/enfermeria_plazas_siap.json,Plazas de enfermería en los equipos de atención primaria,json,91672,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/enfermeria_primaria_1000_inclasns.csv,Enfermería de atención primaria por 1.000 personas asignadas,csv,92141,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/enfermeria_primaria_1000_inclasns.json,Enfermería de atención primaria por 1.000 personas asignadas,json,103239,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/equipos_pet_millon_sns_siae.csv,Equipos de PET por millón de habitantes (hospitales del SNS),csv,50438,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_pet_millon_sns_siae.json,Equipos de PET por millón de habitantes (hospitales del SNS),json,66349,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_pet_millon_todos_siae.csv,Equipos de PET por millón de habitantes (todos los hospitales),csv,51637,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_pet_millon_todos_siae.json,Equipos de PET por millón de habitantes (todos los hospitales),json,66210,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_rm_millon_sns_siae.csv,Equipos de resonancia magnética por millón de habitantes (hospitales del SNS),csv,50311,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_rm_millon_sns_siae.json,Equipos de resonancia magnética por millón de habitantes (hospitales del SNS),json,65817,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_rm_millon_todos_siae.csv,Equipos de resonancia magnética por millón de habitantes (todos los hospitales),csv,51658,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_rm_millon_todos_siae.json,Equipos de resonancia magnética por millón de habitantes (todos los hospitales),json,65664,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_tac_millon_sns_siae.csv,Equipos de TAC por millón de habitantes (hospitales del SNS),csv,50826,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_tac_millon_sns_siae.json,Equipos de TAC por millón de habitantes (hospitales del SNS),json,65816,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_tac_millon_todos_siae.csv,Equipos de TAC por millón de habitantes (todos los hospitales),csv,51983,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/equipos_tac_millon_todos_siae.json,Equipos de TAC por millón de habitantes (todos los hospitales),json,65702,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/espera_cadera_mediana_ocde.csv,Espera para una prótesis de cadera,csv,180703,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/espera_cadera_mediana_ocde.json,Espera para una prótesis de cadera,json,57062,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/espera_cataratas_mediana_ocde.csv,Espera para operarse de cataratas,csv,178475,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/espera_cataratas_mediana_ocde.json,Espera para operarse de cataratas,json,57029,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/espera_colecistectomia_dias_inclasns.csv,Espera para operarse de la vesícula (colecistectomía),csv,56878,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_colecistectomia_dias_inclasns.json,Espera para operarse de la vesícula (colecistectomía),json,65216,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_consulta_especialista_dias_inclasns.csv,Espera para una primera consulta con el especialista,csv,57639,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_consulta_especialista_dias_inclasns.json,Espera para una primera consulta con el especialista,json,66940,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_consulta_mas_2_meses_pct_inclasns.csv,Personas que esperan más de 60 días la primera consulta con el especialista,csv,59235,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_consulta_mas_2_meses_pct_inclasns.json,Personas que esperan más de 60 días la primera consulta con el especialista,json,68175,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_histerectomia_dias_inclasns.csv,Espera para operarse del útero (histerectomía),csv,36362,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_histerectomia_dias_inclasns.json,Espera para operarse del útero (histerectomía),json,42939,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_medico_familia_dias_barometro.csv,"Días de espera para el médico de familia, entre quienes esperaron más de un día",csv,27392,2026-12-08,sanidad,cis-barometro-sanitario
-datos/indicadores/espera_medico_familia_dias_barometro.json,"Días de espera para el médico de familia, entre quienes esperaron más de un día",json,25086,2026-12-08,sanidad,cis-barometro-sanitario
-datos/indicadores/espera_medico_familia_mas_un_dia_barometro.csv,Personas que esperaron más de un día porque no había cita antes,csv,28026,2026-12-08,sanidad,cis-barometro-sanitario
-datos/indicadores/espera_medico_familia_mas_un_dia_barometro.json,Personas que esperaron más de un día porque no había cita antes,json,25345,2026-12-08,sanidad,cis-barometro-sanitario
-datos/indicadores/espera_operacion_dias_inclasns.csv,Espera para una operación no urgente,csv,56844,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_operacion_dias_inclasns.json,Espera para una operación no urgente,json,66025,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_operacion_mas_6_meses_pct_inclasns.csv,Personas que llevan más de seis meses esperando una operación no urgente,csv,56345,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_operacion_mas_6_meses_pct_inclasns.json,Personas que llevan más de seis meses esperando una operación no urgente,json,64817,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_protesis_rodilla_dias_inclasns.csv,Espera para una prótesis de rodilla,csv,37359,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_protesis_rodilla_dias_inclasns.json,Espera para una prótesis de rodilla,json,44086,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/espera_rodilla_mediana_ocde.csv,Espera para una prótesis de rodilla,csv,180286,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/espera_rodilla_mediana_ocde.json,Espera para una prótesis de rodilla,json,57155,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/esperanza_vida_65_ine.csv,Esperanza de vida a los 65 años,csv,369567,2026-12-07,ine,ine-cc-by-4.0
-datos/indicadores/esperanza_vida_65_ine.json,Esperanza de vida a los 65 años,json,649928,2026-12-07,ine,ine-cc-by-4.0
-datos/indicadores/esperanza_vida_nacer_ine.csv,Esperanza de vida al nacer,csv,378774,2026-12-07,ine,ine-cc-by-4.0
-datos/indicadores/esperanza_vida_nacer_ine.json,Esperanza de vida al nacer,json,659287,2026-12-07,ine,ine-cc-by-4.0
-datos/indicadores/esperanza_vida_nacer_ocde.csv,Esperanza de vida al nacer,csv,4482880,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/esperanza_vida_nacer_ocde.json,Esperanza de vida al nacer,json,1444950,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/estancia_media_agudos_1997_sns_siae.csv,"Estancia media, serie desde 1997 (hospitales de agudos del SNS)",csv,127223,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancia_media_agudos_1997_sns_siae.json,"Estancia media, serie desde 1997 (hospitales de agudos del SNS)",json,125093,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancia_media_agudos_1997_todos_siae.csv,"Estancia media, serie desde 1997 (todos los hospitales de agudos)",csv,129357,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancia_media_agudos_1997_todos_siae.json,"Estancia media, serie desde 1997 (todos los hospitales de agudos)",json,125554,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancia_media_agudos_sns_inclasns.csv,Estancia media en los hospitales de agudos del SNS (INCLASNS),csv,64887,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/estancia_media_agudos_sns_inclasns.json,Estancia media en los hospitales de agudos del SNS (INCLASNS),json,73584,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/estancia_media_agudos_sns_siae.csv,Estancia media (hospitales de agudos del SNS),csv,57126,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancia_media_agudos_sns_siae.json,Estancia media (hospitales de agudos del SNS),json,66961,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancia_media_agudos_todos_siae.csv,Estancia media (todos los hospitales de agudos),csv,58262,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancia_media_agudos_todos_siae.json,Estancia media (todos los hospitales de agudos),json,66918,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancia_media_hospital_publico_grd.csv,Días que dura de media una hospitalización en hospitales públicos,csv,366451,2026-12-09,sanidad,sanidad-aviso-legal
-datos/indicadores/estancia_media_hospital_publico_grd.json,Días que dura de media una hospitalización en hospitales públicos,json,365882,2026-12-09,sanidad,sanidad-aviso-legal
-datos/indicadores/estancias_sns_siae.csv,Estancias de hospitalización (hospitales del SNS),csv,54464,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancias_sns_siae.json,Estancias de hospitalización (hospitales del SNS),json,63622,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancias_todos_siae.csv,Estancias de hospitalización (todos los hospitales),csv,55625,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estancias_todos_siae.json,Estancias de hospitalización (todos los hospitales),json,63512,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estudios_rm_1000_sns_siae.csv,Estudios de resonancia magnética por 1.000 habitantes (hospitales del SNS),csv,53987,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estudios_rm_1000_sns_siae.json,Estudios de resonancia magnética por 1.000 habitantes (hospitales del SNS),json,65841,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estudios_rm_1000_todos_siae.csv,Estudios de resonancia magnética por 1.000 habitantes (todos los hospitales),csv,55145,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estudios_rm_1000_todos_siae.json,Estudios de resonancia magnética por 1.000 habitantes (todos los hospitales),json,65561,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estudios_tac_1000_sns_siae.csv,Estudios de TAC por 1.000 habitantes (hospitales del SNS),csv,54350,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estudios_tac_1000_sns_siae.json,Estudios de TAC por 1.000 habitantes (hospitales del SNS),json,65637,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estudios_tac_1000_todos_siae.csv,Estudios de TAC por 1.000 habitantes (todos los hospitales),csv,55552,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/estudios_tac_1000_todos_siae.json,Estudios de TAC por 1.000 habitantes (todos los hospitales),json,65568,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/fisioterapia_plazas_siap.csv,Plazas de fisioterapia en atención primaria,csv,23309,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/fisioterapia_plazas_siap.json,Plazas de fisioterapia en atención primaria,json,34719,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/frecuentacion_enfermeria_siap.csv,Consultas de enfermería por persona y año,csv,72784,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/frecuentacion_enfermeria_siap.json,Consultas de enfermería por persona y año,json,83491,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/frecuentacion_medicina_familia_siap.csv,Consultas de medicina de familia por persona y año,csv,74919,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/frecuentacion_medicina_familia_siap.json,Consultas de medicina de familia por persona y año,json,84482,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/frecuentacion_pediatria_siap.csv,Consultas de pediatría por persona y año,csv,72419,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/frecuentacion_pediatria_siap.json,Consultas de pediatría por persona y año,json,82299,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_ambulatorio_pct_ocde.csv,Parte del gasto sanitario que va a proveedores ambulatorios,csv,721985,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_ambulatorio_pct_ocde.json,Parte del gasto sanitario que va a proveedores ambulatorios,json,218345,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_bolsillo_pct_ocde.csv,Parte del gasto sanitario que pagan los hogares de su bolsillo,csv,975618,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_bolsillo_pct_ocde.json,Parte del gasto sanitario que pagan los hogares de su bolsillo,json,290558,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_capital_egsp.csv,Gasto sanitario público en inversiones,csv,110720,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_capital_egsp.json,Gasto sanitario público en inversiones,json,102771,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_capital_fijo_egsp.csv,Gasto sanitario público en consumo de capital fijo (amortizaciones contabilizadas),csv,110664,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_capital_fijo_egsp.json,Gasto sanitario público en consumo de capital fijo (amortizaciones contabilizadas),json,103147,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_capital_fijo_pct_egsp.csv,Parte del gasto sanitario público que va a consumo de capital fijo (amortizaciones contabilizadas),csv,114419,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_capital_fijo_pct_egsp.json,Parte del gasto sanitario público que va a consumo de capital fijo (amortizaciones contabilizadas),json,106957,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_capital_pct_egsp.csv,Parte del gasto sanitario público que va a inversiones,csv,113908,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_capital_pct_egsp.json,Parte del gasto sanitario público que va a inversiones,json,106039,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_conciertos_egsp.csv,Gasto sanitario público en conciertos,csv,111948,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_conciertos_egsp.json,Gasto sanitario público en conciertos,json,104444,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_conciertos_pct_egsp.csv,Parte del gasto sanitario público que va a conciertos,csv,115001,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_conciertos_pct_egsp.json,Parte del gasto sanitario público que va a conciertos,json,107577,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_conciertos_pct_inclasns.csv,Parte del gasto sanitario público que va a conciertos con centros privados,csv,84204,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/gasto_conciertos_pct_inclasns.json,Parte del gasto sanitario público que va a conciertos con centros privados,json,95701,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/gasto_consumo_intermedio_egsp.csv,Gasto sanitario público en compras de bienes y servicios,csv,115992,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_consumo_intermedio_egsp.json,Gasto sanitario público en compras de bienes y servicios,json,108036,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_consumo_intermedio_pct_egsp.csv,Parte del gasto sanitario público que va a compras de bienes y servicios,csv,118517,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_consumo_intermedio_pct_egsp.json,Parte del gasto sanitario público que va a compras de bienes y servicios,json,110641,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_corriente_hab_ppa_ocde.csv,Gasto sanitario por habitante,csv,1229293,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_corriente_hab_ppa_ocde.json,Gasto sanitario por habitante,json,373793,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_corriente_pib_ocde.csv,Gasto sanitario sobre el PIB,csv,1245609,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_corriente_pib_ocde.json,Gasto sanitario sobre el PIB,json,370476,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_farmacia_pct_egsp.csv,Parte del gasto sanitario público que va a recetas de farmacia,csv,114408,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_farmacia_pct_egsp.json,Parte del gasto sanitario público que va a recetas de farmacia,json,105171,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hogares_sanidad_persona_inclasns.csv,Gasto de los hogares en sanidad por persona,csv,78835,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/gasto_hogares_sanidad_persona_inclasns.json,Gasto de los hogares en sanidad por persona,json,89463,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/gasto_hogares_sanidad_persona_ine.csv,"Gasto de los hogares en sanidad por persona, serie homogénea del INE",csv,32446,2026-12-17,ine,ine-cc-by-4.0
-datos/indicadores/gasto_hogares_sanidad_persona_ine.json,"Gasto de los hogares en sanidad por persona, serie homogénea del INE",json,52418,2026-12-17,ine,ine-cc-by-4.0
-datos/indicadores/gasto_hospital_hab_sns_siae.csv,Gasto de los hospitales por habitante (hospitales del SNS),csv,50109,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_hab_sns_siae.json,Gasto de los hospitales por habitante (hospitales del SNS),json,66204,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_hab_todos_siae.csv,Gasto de los hospitales por habitante (todos los hospitales),csv,51294,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_hab_todos_siae.json,Gasto de los hospitales por habitante (todos los hospitales),json,66118,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_personal_sns_siae.csv,Gasto en personal de los hospitales (hospitales del SNS),csv,52459,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_personal_sns_siae.json,Gasto en personal de los hospitales (hospitales del SNS),json,68468,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_personal_todos_siae.csv,Gasto en personal de los hospitales (todos los hospitales),csv,53606,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_personal_todos_siae.json,Gasto en personal de los hospitales (todos los hospitales),json,68344,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_sns_siae.csv,Gasto de los hospitales (hospitales del SNS),csv,49964,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_sns_siae.json,Gasto de los hospitales (hospitales del SNS),json,65896,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_todos_siae.csv,Gasto de los hospitales (todos los hospitales),csv,51117,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospital_todos_siae.json,Gasto de los hospitales (todos los hospitales),json,65778,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospitalaria_pct_egsp.csv,Parte del gasto sanitario público que va a hospitales y especialistas,csv,115830,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospitalaria_pct_egsp.json,Parte del gasto sanitario público que va a hospitales y especialistas,json,106645,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_hospitales_pct_ocde.csv,Parte del gasto sanitario que va a hospitales,csv,732524,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_hospitales_pct_ocde.json,Parte del gasto sanitario que va a hospitales,json,220651,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_minoristas_pct_ocde.csv,Parte del gasto sanitario que va a farmacias y otros minoristas,csv,735242,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_minoristas_pct_ocde.json,Parte del gasto sanitario que va a farmacias y otros minoristas,json,221347,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_personal_egsp.csv,Gasto sanitario público en personal,csv,111723,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_personal_egsp.json,Gasto sanitario público en personal,json,104015,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_personal_pct_egsp.csv,Parte del gasto sanitario público que va a personal,csv,114230,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_personal_pct_egsp.json,Parte del gasto sanitario público que va a personal,json,106602,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_personal_pct_inclasns.csv,Parte del gasto sanitario público que va a pagar al personal,csv,83462,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/gasto_personal_pct_inclasns.json,Parte del gasto sanitario público que va a pagar al personal,json,94828,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/gasto_primaria_pct_egsp.csv,Parte del gasto sanitario público que va a atención primaria,csv,114470,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_primaria_pct_egsp.json,Parte del gasto sanitario público que va a atención primaria,json,105488,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_publico_hab_egsp.csv,Gasto sanitario público por habitante,csv,113980,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_publico_hab_egsp.json,Gasto sanitario público por habitante,json,105342,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_publico_pct_ocde.csv,Parte del gasto sanitario que es pública,csv,1194701,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_publico_pct_ocde.json,Parte del gasto sanitario que es pública,json,354030,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_publico_pib_egsp.csv,Gasto sanitario público sobre el PIB de la comunidad,csv,113714,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_publico_pib_egsp.json,Gasto sanitario público sobre el PIB de la comunidad,json,104767,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_publico_total_egsp.csv,Gasto sanitario público de la comunidad,csv,114051,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_publico_total_egsp.json,Gasto sanitario público de la comunidad,json,105389,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_recetas_hab_inclasns.csv,Gasto público en recetas en farmacias por habitante,csv,66965,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/gasto_recetas_hab_inclasns.json,Gasto público en recetas en farmacias por habitante,json,75875,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/gasto_recetas_variacion_pct_inclasns.csv,Variación del gasto público en recetas en farmacias respecto al año anterior,csv,70125,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/gasto_recetas_variacion_pct_inclasns.json,Variación del gasto público en recetas en farmacias respecto al año anterior,json,79002,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/gasto_subsector_egsp.csv,"Gasto sanitario público consolidado de la comunidad, antes de transferencias a otros sectores",csv,112342,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_subsector_egsp.json,"Gasto sanitario público consolidado de la comunidad, antes de transferencias a otros sectores",json,104679,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_transferencias_corrientes_egsp.csv,Gasto sanitario público en transferencias corrientes,csv,118477,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_transferencias_corrientes_egsp.json,Gasto sanitario público en transferencias corrientes,json,110935,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_transferencias_corrientes_pct_egsp.csv,Parte del gasto sanitario público que va a transferencias corrientes,csv,121430,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_transferencias_corrientes_pct_egsp.json,Parte del gasto sanitario público que va a transferencias corrientes,json,113968,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/gasto_voluntario_pct_ocde.csv,Parte del gasto sanitario que pagan los seguros voluntarios,csv,907938,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/gasto_voluntario_pct_ocde.json,Parte del gasto sanitario que pagan los seguros voluntarios,json,272030,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/genericos_envases_pct_inclasns.csv,Envases de medicamentos genéricos sobre el total de las recetas,csv,68113,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/genericos_envases_pct_inclasns.json,Envases de medicamentos genéricos sobre el total de las recetas,json,76923,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/hospitales_sns_siae.csv,Hospitales (hospitales del SNS),csv,47715,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/hospitales_sns_siae.json,Hospitales (hospitales del SNS),json,62641,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/hospitales_todos_siae.csv,Hospitales (todos los hospitales),csv,48882,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/hospitales_todos_siae.json,Hospitales (todos los hospitales),json,62283,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/hospitalizacion_domicilio_episodios_sns_siae.csv,Pacientes de hospitalización a domicilio (hospitales del SNS),csv,63918,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/hospitalizacion_domicilio_episodios_sns_siae.json,Pacientes de hospitalización a domicilio (hospitales del SNS),json,71114,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/hospitalizacion_domicilio_episodios_todos_siae.csv,Pacientes de hospitalización a domicilio (todos los hospitales),csv,65066,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/hospitalizacion_domicilio_episodios_todos_siae.json,Pacientes de hospitalización a domicilio (todos los hospitales),json,71026,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/indice_envejecimiento_ine.csv,Índice de envejecimiento,csv,130336,2026-12-07,ine,ine-cc-by-4.0
-datos/indicadores/indice_envejecimiento_ine.json,Índice de envejecimiento,json,226732,2026-12-07,ine,ine-cc-by-4.0
-datos/indicadores/intervenciones_1000_sns_siae.csv,Intervenciones quirúrgicas por 1.000 habitantes (hospitales del SNS),csv,54569,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_1000_sns_siae.json,Intervenciones quirúrgicas por 1.000 habitantes (hospitales del SNS),json,67702,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_1000_todos_siae.csv,Intervenciones quirúrgicas por 1.000 habitantes (todos los hospitales),csv,55833,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_1000_todos_siae.json,Intervenciones quirúrgicas por 1.000 habitantes (todos los hospitales),json,67859,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_agudos_1997_sns_siae.csv,"Intervenciones quirúrgicas, serie desde 1997 (hospitales de agudos del SNS)",csv,123825,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_agudos_1997_sns_siae.json,"Intervenciones quirúrgicas, serie desde 1997 (hospitales de agudos del SNS)",json,125853,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_agudos_1997_todos_siae.csv,"Intervenciones quirúrgicas, serie desde 1997 (todos los hospitales de agudos)",csv,126064,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_agudos_1997_todos_siae.json,"Intervenciones quirúrgicas, serie desde 1997 (todos los hospitales de agudos)",json,126599,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_financiacion_publica_sns_siae.csv,Intervenciones de cirugía mayor ambulatoria con financiación pública (hospitales del SNS),csv,58058,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_financiacion_publica_sns_siae.json,Intervenciones de cirugía mayor ambulatoria con financiación pública (hospitales del SNS),json,72836,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_financiacion_publica_todos_siae.csv,Intervenciones de cirugía mayor ambulatoria con financiación pública (todos los hospitales),csv,59207,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_financiacion_publica_todos_siae.json,Intervenciones de cirugía mayor ambulatoria con financiación pública (todos los hospitales),json,72609,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_financiacion_total_sns_siae.csv,"Intervenciones de cirugía mayor ambulatoria, total de la tabla de financiación (hospitales del SNS)",csv,57488,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_financiacion_total_sns_siae.json,"Intervenciones de cirugía mayor ambulatoria, total de la tabla de financiación (hospitales del SNS)",json,72164,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_financiacion_total_todos_siae.csv,"Intervenciones de cirugía mayor ambulatoria, total de la tabla de financiación (todos los hospitales)",csv,58644,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_financiacion_total_todos_siae.json,"Intervenciones de cirugía mayor ambulatoria, total de la tabla de financiación (todos los hospitales)",json,72053,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_sns_siae.csv,Intervenciones de cirugía mayor ambulatoria (hospitales del SNS),csv,54353,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_sns_siae.json,Intervenciones de cirugía mayor ambulatoria (hospitales del SNS),json,66373,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_todos_siae.csv,Intervenciones de cirugía mayor ambulatoria (todos los hospitales),csv,55509,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_cma_todos_siae.json,Intervenciones de cirugía mayor ambulatoria (todos los hospitales),json,66262,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_con_ingreso_sns_siae.csv,Intervenciones quirúrgicas con ingreso (hospitales del SNS),csv,56642,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_con_ingreso_sns_siae.json,Intervenciones quirúrgicas con ingreso (hospitales del SNS),json,68301,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_con_ingreso_todos_siae.csv,Intervenciones quirúrgicas con ingreso (todos los hospitales),csv,57835,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_con_ingreso_todos_siae.json,Intervenciones quirúrgicas con ingreso (todos los hospitales),json,68224,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_menores_sns_siae.csv,Pequeñas intervenciones sin ingreso (hospitales del SNS),csv,55446,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_menores_sns_siae.json,Pequeñas intervenciones sin ingreso (hospitales del SNS),json,68680,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_menores_todos_siae.csv,Pequeñas intervenciones sin ingreso (todos los hospitales),csv,56637,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_menores_todos_siae.json,Pequeñas intervenciones sin ingreso (todos los hospitales),json,68673,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_sns_siae.csv,Intervenciones quirúrgicas (hospitales del SNS),csv,53313,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_sns_siae.json,Intervenciones quirúrgicas (hospitales del SNS),json,66018,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_todos_siae.csv,Intervenciones quirúrgicas (todos los hospitales),csv,54521,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/intervenciones_todos_siae.json,Intervenciones quirúrgicas (todos los hospitales),json,65955,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/matronas_plazas_siap.csv,Plazas de matrona en atención primaria,csv,21959,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/matronas_plazas_siap.json,Plazas de matrona en atención primaria,json,32650,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.csv,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,csv,67571,2026-12-17,sanidad,cis-barometro-sanitario
-datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.json,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,json,65549,2026-12-17,sanidad,cis-barometro-sanitario
-datos/indicadores/medicos_112_061_plazas_siap.csv,Plazas de médico en los servicios de urgencias y emergencias 112/061,csv,64171,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_112_061_plazas_siap.json,Plazas de médico en los servicios de urgencias y emergencias 112/061,json,61058,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_eap_plazas_siap.csv,Plazas de médico en los equipos de atención primaria (familia y pediatría),csv,93199,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_eap_plazas_siap.json,Plazas de médico en los equipos de atención primaria (familia y pediatría),json,91992,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_ejercicio_1000_ocde.csv,Médicos en ejercicio,csv,858937,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/medicos_ejercicio_1000_ocde.json,Médicos en ejercicio,json,281237,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/medicos_especializada_1000_inclasns.csv,Médicos de atención especializada por 1.000 habitantes (centros públicos y privados),csv,122490,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/medicos_especializada_1000_inclasns.json,Médicos de atención especializada por 1.000 habitantes (centros públicos y privados),json,136769,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/medicos_especializada_sns_pct_inclasns.csv,Parte de los médicos de atención especializada que trabaja en centros del SNS,csv,119693,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/medicos_especializada_sns_pct_inclasns.json,Parte de los médicos de atención especializada que trabaja en centros del SNS,json,133695,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/medicos_familia_plazas_siap.csv,Plazas de medicina de familia en atención primaria,csv,96051,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_familia_plazas_siap.json,Plazas de medicina de familia en atención primaria,json,94278,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_generalistas_1000_ocde.csv,Médicos generalistas,csv,708447,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/medicos_generalistas_1000_ocde.json,Médicos generalistas,json,225690,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/medicos_hospital_sns_siae.csv,Médicos de los hospitales del SNS (personas),csv,58886,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_hospital_sns_siae.json,Médicos de los hospitales del SNS (personas),json,64555,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_hospital_todos_siae.csv,Médicos de todos los hospitales (personas),csv,50914,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_hospital_todos_siae.json,Médicos de todos los hospitales (personas),json,65091,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/medicos_primaria_1000_inclasns.csv,Médicos de atención primaria por 1.000 personas asignadas,csv,86708,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/medicos_primaria_1000_inclasns.json,Médicos de atención primaria por 1.000 personas asignadas,json,97671,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mir_hospital_sns_siae.csv,Médicos residentes (MIR) de los hospitales del SNS (personas),csv,57546,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/mir_hospital_sns_siae.json,Médicos residentes (MIR) de los hospitales del SNS (personas),json,63223,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/mir_hospital_todos_siae.csv,Médicos residentes (MIR) de todos los hospitales (personas),csv,49566,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/mir_hospital_todos_siae.json,Médicos residentes (MIR) de todos los hospitales (personas),json,63571,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/mortalidad_ajustada_eurostat.csv,"Mortalidad por todas las causas, ajustada por edad",csv,187647,2026-12-07,eurostat,eurostat-reutilizacion
-datos/indicadores/mortalidad_ajustada_eurostat.json,"Mortalidad por todas las causas, ajustada por edad",json,151965,2026-12-07,eurostat,eurostat-reutilizacion
-datos/indicadores/mortalidad_infantil_ine.csv,Mortalidad infantil,csv,373244,2026-12-07,ine,ine-cc-by-4.0
-datos/indicadores/mortalidad_infantil_ine.json,Mortalidad infantil,json,653736,2026-12-07,ine,ine-cc-by-4.0
-datos/indicadores/mortalidad_infantil_ocde.csv,Mortalidad infantil,csv,1626250,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/mortalidad_infantil_ocde.json,Mortalidad infantil,json,502718,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/mortalidad_prematura_cancer_inclasns.csv,Mortalidad prematura por cáncer,csv,457284,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mortalidad_prematura_cancer_inclasns.json,Mortalidad prematura por cáncer,json,501478,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mortalidad_prematura_cardiopatia_inclasns.csv,Mortalidad prematura por cardiopatía isquémica,csv,468034,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mortalidad_prematura_cardiopatia_inclasns.json,Mortalidad prematura por cardiopatía isquémica,json,512209,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mortalidad_prematura_cerebrovascular_inclasns.csv,Mortalidad prematura por enfermedad cerebrovascular,csv,476438,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mortalidad_prematura_cerebrovascular_inclasns.json,Mortalidad prematura por enfermedad cerebrovascular,json,520629,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mortalidad_prematura_diabetes_inclasns.csv,Mortalidad prematura por diabetes mellitus,csv,461706,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mortalidad_prematura_diabetes_inclasns.json,Mortalidad prematura por diabetes mellitus,json,505860,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mortalidad_prematura_epoc_inclasns.csv,Mortalidad prematura por EPOC,csv,453051,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mortalidad_prematura_epoc_inclasns.json,Mortalidad prematura por EPOC,json,497207,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/mortalidad_prevenible_ocde.csv,Mortalidad prevenible,csv,1760407,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/mortalidad_prevenible_ocde.json,Mortalidad prevenible,json,550637,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/mortalidad_tratable_ocde.csv,Mortalidad tratable,csv,1754178,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/mortalidad_tratable_ocde.json,Mortalidad tratable,json,544317,2026-12-07,ocde,ocde-condiciones
-datos/indicadores/ocupacion_camas_agudos_pct_sns_siae.csv,Ocupación de las camas (hospitales de agudos del SNS),csv,58831,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/ocupacion_camas_agudos_pct_sns_siae.json,Ocupación de las camas (hospitales de agudos del SNS),json,67834,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/ocupacion_camas_agudos_pct_todos_siae.csv,Ocupación de las camas (todos los hospitales de agudos),csv,59958,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/ocupacion_camas_agudos_pct_todos_siae.json,Ocupación de las camas (todos los hospitales de agudos),json,67962,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/pacientes_espera_consulta_1000_inclasns.csv,"Personas en lista de espera para una primera consulta con el especialista, por 1.000 personas con tarjeta sanitaria",csv,60664,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/pacientes_espera_consulta_1000_inclasns.json,"Personas en lista de espera para una primera consulta con el especialista, por 1.000 personas con tarjeta sanitaria",json,69154,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/pacientes_espera_operacion_1000_inclasns.csv,"Personas en lista de espera para una operación no urgente, por 1.000 personas con tarjeta sanitaria",csv,60813,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/pacientes_espera_operacion_1000_inclasns.json,"Personas en lista de espera para una operación no urgente, por 1.000 personas con tarjeta sanitaria",json,69571,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/partos_privados_siae.csv,Partos (hospitales privados fuera del SNS),csv,49215,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/partos_privados_siae.json,Partos (hospitales privados fuera del SNS),json,60111,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/partos_sns_siae.csv,Partos (hospitales del SNS),csv,50773,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/partos_sns_siae.json,Partos (hospitales del SNS),json,61968,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/partos_todos_siae.csv,Partos (todos los hospitales),csv,51933,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/partos_todos_siae.json,Partos (todos los hospitales),json,61857,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/pediatria_plazas_siap.csv,Plazas de pediatría en los equipos de atención primaria,csv,92094,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/pediatria_plazas_siap.json,Plazas de pediatría en los equipos de atención primaria,json,90551,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/personal_total_sns_siae.csv,Personal de los hospitales del SNS (personas),csv,58536,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/personal_total_sns_siae.json,Personal de los hospitales del SNS (personas),json,64243,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/personal_total_todos_siae.csv,"Personal de los hospitales (todos los hospitales, personas)",csv,50567,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/personal_total_todos_siae.json,"Personal de los hospitales (todos los hospitales, personas)",json,64424,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/personas_por_enfermera_siap.csv,Personas asignadas por cada enfermera,csv,95026,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/personas_por_enfermera_siap.json,Personas asignadas por cada enfermera,json,94008,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/personas_por_medico_familia_siap.csv,Personas asignadas por cada médico de familia,csv,97097,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/personas_por_medico_familia_siap.json,Personas asignadas por cada médico de familia,json,95513,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/personas_por_pediatra_siap.csv,Personas asignadas por cada pediatra,csv,94362,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/personas_por_pediatra_siap.json,Personas asignadas por cada pediatra,json,93139,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/peso_medio_hospital_publico_grd.csv,Complejidad media de las hospitalizaciones en hospitales públicos (peso medio),csv,366402,2026-12-09,sanidad,sanidad-aviso-legal
-datos/indicadores/peso_medio_hospital_publico_grd.json,Complejidad media de las hospitalizaciones en hospitales públicos (peso medio),json,366588,2026-12-09,sanidad,sanidad-aviso-legal
-datos/indicadores/pib_hab_ine.csv,PIB por habitante,csv,57847,2026-12-16,ine,ine-cc-by-4.0
-datos/indicadores/pib_hab_ine.json,PIB por habitante,json,107930,2026-12-16,ine,ine-cc-by-4.0
-datos/indicadores/poblacion_1_julio_ine.csv,Población residente a 1 de julio,csv,403824,2026-12-16,ine,ine-cc-by-4.0
-datos/indicadores/poblacion_1_julio_ine.json,Población residente a 1 de julio,json,707305,2026-12-16,ine,ine-cc-by-4.0
-datos/indicadores/poblacion_asignada_65_mas_siap.csv,Población de 65 años o más con tarjeta sanitaria asignada a atención primaria,csv,90471,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/poblacion_asignada_65_mas_siap.json,Población de 65 años o más con tarjeta sanitaria asignada a atención primaria,json,96232,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/poblacion_asignada_siap.csv,Población con tarjeta sanitaria asignada a atención primaria,csv,76566,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/poblacion_asignada_siap.json,Población con tarjeta sanitaria asignada a atención primaria,json,93045,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/poblacion_mayor_pct_ine.csv,Porcentaje de población de cierta edad o más,csv,998972,2026-12-07,ine,ine-cc-by-4.0
-datos/indicadores/poblacion_mayor_pct_ine.json,Porcentaje de población de cierta edad o más,json,1757988,2026-12-07,ine,ine-cc-by-4.0
-datos/indicadores/primeras_consultas_pct_sns_siae.csv,Primeras consultas sobre el total (hospitales del SNS),csv,55685,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/primeras_consultas_pct_sns_siae.json,Primeras consultas sobre el total (hospitales del SNS),json,66928,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/primeras_consultas_pct_todos_siae.csv,Primeras consultas sobre el total (todos los hospitales),csv,56836,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/primeras_consultas_pct_todos_siae.json,Primeras consultas sobre el total (todos los hospitales),json,66808,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/puestos_hospital_dia_100000_sns_siae.csv,Puestos de hospital de día por 100.000 habitantes (hospitales del SNS),csv,53411,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/puestos_hospital_dia_100000_sns_siae.json,Puestos de hospital de día por 100.000 habitantes (hospitales del SNS),json,68898,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/puestos_hospital_dia_100000_todos_siae.csv,Puestos de hospital de día por 100.000 habitantes (todos los hospitales),csv,54553,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/puestos_hospital_dia_100000_todos_siae.json,Puestos de hospital de día por 100.000 habitantes (todos los hospitales),json,68735,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/quirofanos_sns_siae.csv,Quirófanos (hospitales del SNS),csv,47914,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/quirofanos_sns_siae.json,Quirófanos (hospitales del SNS),json,62631,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/quirofanos_todos_siae.csv,Quirófanos (todos los hospitales),csv,49113,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/quirofanos_todos_siae.json,Quirófanos (todos los hospitales),json,62559,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/satisfaccion_sistema_inclasns.csv,Satisfacción con el sistema sanitario público,csv,174164,2026-12-17,sanidad,cis-barometro-sanitario
-datos/indicadores/satisfaccion_sistema_inclasns.json,Satisfacción con el sistema sanitario público,json,160657,2026-12-17,sanidad,cis-barometro-sanitario
-datos/indicadores/sesiones_hospital_dia_sns_siae.csv,Sesiones de hospital de día (hospitales del SNS),csv,60494,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/sesiones_hospital_dia_sns_siae.json,Sesiones de hospital de día (hospitales del SNS),json,67526,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/sesiones_hospital_dia_todos_siae.csv,Sesiones de hospital de día (todos los hospitales),csv,61656,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/sesiones_hospital_dia_todos_siae.json,Sesiones de hospital de día (todos los hospitales),json,67379,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/sin_atencion_por_coste_eurostat.csv,Personas que se quedaron sin atención médica por no poder pagarla,csv,29022,2026-12-17,eurostat,eurostat-reutilizacion
-datos/indicadores/sin_atencion_por_coste_eurostat.json,Personas que se quedaron sin atención médica por no poder pagarla,json,26791,2026-12-17,eurostat,eurostat-reutilizacion
-datos/indicadores/sin_atencion_por_lista_espera_eurostat.csv,Personas que se quedaron sin atención médica por lista de espera,csv,28870,2026-12-07,eurostat,eurostat-reutilizacion
-datos/indicadores/sin_atencion_por_lista_espera_eurostat.json,Personas que se quedaron sin atención médica por lista de espera,json,26567,2026-12-07,eurostat,eurostat-reutilizacion
-datos/indicadores/trabajo_social_plazas_siap.csv,Plazas de trabajo social en atención primaria,csv,24050,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/trabajo_social_plazas_siap.json,Plazas de trabajo social en atención primaria,json,35513,2026-12-17,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_1000_sns_siae.csv,Urgencias atendidas en el hospital por 1.000 habitantes (hospitales del SNS),csv,53698,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_1000_sns_siae.json,Urgencias atendidas en el hospital por 1.000 habitantes (hospitales del SNS),json,65594,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_1000_todos_siae.csv,Urgencias atendidas en el hospital por 1.000 habitantes (todos los hospitales),csv,54838,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_1000_todos_siae.json,Urgencias atendidas en el hospital por 1.000 habitantes (todos los hospitales),json,65733,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_financiacion_publica_sns_siae.csv,Urgencias atendidas en el hospital con financiación pública (hospitales del SNS),csv,55826,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_financiacion_publica_sns_siae.json,Urgencias atendidas en el hospital con financiación pública (hospitales del SNS),json,70375,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_financiacion_publica_todos_siae.csv,Urgencias atendidas en el hospital con financiación pública (todos los hospitales),csv,56974,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_financiacion_publica_todos_siae.json,Urgencias atendidas en el hospital con financiación pública (todos los hospitales),json,70252,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_financiacion_total_sns_siae.csv,"Urgencias atendidas en el hospital, total de la tabla de financiación (hospitales del SNS)",csv,55270,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_financiacion_total_sns_siae.json,"Urgencias atendidas en el hospital, total de la tabla de financiación (hospitales del SNS)",json,69709,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_financiacion_total_todos_siae.csv,"Urgencias atendidas en el hospital, total de la tabla de financiación (todos los hospitales)",csv,56454,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_financiacion_total_todos_siae.json,"Urgencias atendidas en el hospital, total de la tabla de financiación (todos los hospitales)",json,69378,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_hospital_1000_inclasns.csv,"Urgencias atendidas en los hospitales, por 1.000 habitantes",csv,89935,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/urgencias_hospital_1000_inclasns.json,"Urgencias atendidas en los hospitales, por 1.000 habitantes",json,103306,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/urgencias_ingresadas_pct_sns_siae.csv,Urgencias que acaban en ingreso (hospitales del SNS),csv,56229,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_ingresadas_pct_sns_siae.json,Urgencias que acaban en ingreso (hospitales del SNS),json,67730,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_ingresadas_pct_todos_siae.csv,Urgencias que acaban en ingreso (todos los hospitales),csv,57307,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_ingresadas_pct_todos_siae.json,Urgencias que acaban en ingreso (todos los hospitales),json,67537,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_primaria_1000_inclasns.csv,"Urgencias atendidas en atención primaria, por 1.000 personas asignadas",csv,41586,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/urgencias_primaria_1000_inclasns.json,"Urgencias atendidas en atención primaria, por 1.000 personas asignadas",json,51190,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/urgencias_sns_siae.csv,Urgencias atendidas en el hospital (hospitales del SNS),csv,52420,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_sns_siae.json,Urgencias atendidas en el hospital (hospitales del SNS),json,64078,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_todos_siae.csv,Urgencias atendidas en el hospital (todos los hospitales),csv,53604,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/urgencias_todos_siae.json,Urgencias atendidas en el hospital (todos los hospitales),json,63747,2026-12-11,sanidad,sanidad-aviso-legal
-datos/indicadores/valoracion_medico_familia_inclasns.csv,Valoración positiva de la atención del médico de familia,csv,63188,2026-12-17,sanidad,cis-barometro-sanitario
-datos/indicadores/valoracion_medico_familia_inclasns.json,Valoración positiva de la atención del médico de familia,json,61030,2026-12-17,sanidad,cis-barometro-sanitario
-datos/indicadores/vida_saludable_nacer_inclasns.csv,Años de vida saludable al nacer,csv,229429,2026-12-17,sanidad,sanidad-inclasns
-datos/indicadores/vida_saludable_nacer_inclasns.json,Años de vida saludable al nacer,json,253886,2026-12-17,sanidad,sanidad-inclasns
-datos/observaciones.csv,Observaciones publicadas,csv,14498441,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+condiciones.txt,Condiciones de reutilización,txt,60095,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
+datos/indicadores/aceleradores_millon_sns_siae.csv,Aceleradores lineales por millón de habitantes (hospitales del SNS),csv,51114,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/aceleradores_millon_sns_siae.json,Aceleradores lineales por millón de habitantes (hospitales del SNS),json,71303,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/aceleradores_millon_todos_siae.csv,Aceleradores lineales por millón de habitantes (todos los hospitales),csv,52238,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/aceleradores_millon_todos_siae.json,Aceleradores lineales por millón de habitantes (todos los hospitales),json,71046,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_1000_sns_siae.csv,Altas de hospitalización por 1.000 habitantes (hospitales del SNS),csv,54622,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_1000_sns_siae.json,Altas de hospitalización por 1.000 habitantes (hospitales del SNS),json,68767,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_1000_todos_siae.csv,Altas de hospitalización por 1.000 habitantes (todos los hospitales),csv,55923,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_1000_todos_siae.json,Altas de hospitalización por 1.000 habitantes (todos los hospitales),json,68797,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_agudos_1997_sns_siae.csv,"Altas de hospitalización, serie desde 1997 (hospitales de agudos del SNS)",csv,123971,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_agudos_1997_sns_siae.json,"Altas de hospitalización, serie desde 1997 (hospitales de agudos del SNS)",json,130018,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_agudos_1997_todos_siae.csv,"Altas de hospitalización, serie desde 1997 (todos los hospitales de agudos)",csv,126144,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_agudos_1997_todos_siae.json,"Altas de hospitalización, serie desde 1997 (todos los hospitales de agudos)",json,130698,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_financiacion_publica_sns_siae.csv,Altas de hospitalización con financiación pública (hospitales del SNS),csv,54810,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_financiacion_publica_sns_siae.json,Altas de hospitalización con financiación pública (hospitales del SNS),json,73872,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_financiacion_publica_todos_siae.csv,Altas de hospitalización con financiación pública (todos los hospitales),csv,55956,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_financiacion_publica_todos_siae.json,Altas de hospitalización con financiación pública (todos los hospitales),json,74113,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_financiacion_total_sns_siae.csv,"Altas de hospitalización, total de la tabla de financiación (hospitales del SNS)",csv,54244,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_financiacion_total_sns_siae.json,"Altas de hospitalización, total de la tabla de financiación (hospitales del SNS)",json,73240,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_financiacion_total_todos_siae.csv,"Altas de hospitalización, total de la tabla de financiación (todos los hospitales)",csv,55402,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_financiacion_total_todos_siae.json,"Altas de hospitalización, total de la tabla de financiación (todos los hospitales)",json,73493,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_hospital_publico_grd.csv,Hospitalizaciones en hospitales públicos,csv,355256,2026-12-09,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_hospital_publico_grd.json,Hospitalizaciones en hospitales públicos,json,382457,2026-12-09,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_sns_siae.csv,Altas de hospitalización (hospitales del SNS),csv,53389,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_sns_siae.json,Altas de hospitalización (hospitales del SNS),json,67257,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_todos_siae.csv,Altas de hospitalización (todos los hospitales),csv,54547,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/altas_todos_siae.json,Altas de hospitalización (todos los hospitales),json,67144,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_1000_ocde.csv,Camas de hospital,csv,935198,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/camas_1000_ocde.json,Camas de hospital,json,301700,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/camas_funcionamiento_1000_inclasns.csv,"Camas en funcionamiento por 1.000 habitantes, todos los hospitales (INCLASNS)",csv,122508,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/camas_funcionamiento_1000_inclasns.json,"Camas en funcionamiento por 1.000 habitantes, todos los hospitales (INCLASNS)",json,146324,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/camas_funcionamiento_1000_sns_siae.csv,Camas en funcionamiento por 1.000 habitantes (hospitales del SNS),csv,52837,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_1000_sns_siae.json,Camas en funcionamiento por 1.000 habitantes (hospitales del SNS),json,72563,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_1000_todos_siae.csv,Camas en funcionamiento por 1.000 habitantes (todos los hospitales),csv,53994,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_1000_todos_siae.json,Camas en funcionamiento por 1.000 habitantes (todos los hospitales),json,72449,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_agudos_1997_sns_siae.csv,"Camas en funcionamiento, serie desde 1997 (hospitales de agudos del SNS)",csv,131076,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_agudos_1997_sns_siae.json,"Camas en funcionamiento, serie desde 1997 (hospitales de agudos del SNS)",json,137133,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_agudos_1997_todos_siae.csv,"Camas en funcionamiento, serie desde 1997 (todos los hospitales de agudos)",csv,133260,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_agudos_1997_todos_siae.json,"Camas en funcionamiento, serie desde 1997 (todos los hospitales de agudos)",json,137824,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_sns_pct_inclasns.csv,Parte de las camas en funcionamiento que está en hospitales del SNS (INCLASNS),csv,124114,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/camas_funcionamiento_sns_pct_inclasns.json,Parte de las camas en funcionamiento que está en hospitales del SNS (INCLASNS),json,148145,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/camas_funcionamiento_sns_siae.csv,Camas en funcionamiento (hospitales del SNS),csv,51521,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_sns_siae.json,Camas en funcionamiento (hospitales del SNS),json,71045,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_todos_siae.csv,Camas en funcionamiento (todos los hospitales),csv,52671,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_funcionamiento_todos_siae.json,Camas en funcionamiento (todos los hospitales),json,70926,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_instaladas_sns_siae.csv,Camas instaladas (hospitales del SNS),csv,50390,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_instaladas_sns_siae.json,Camas instaladas (hospitales del SNS),json,69937,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_instaladas_todos_siae.csv,Camas instaladas (todos los hospitales),csv,51537,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/camas_instaladas_todos_siae.json,Camas instaladas (todos los hospitales),json,69815,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/centros_salud_siap.csv,Centros de salud,csv,62296,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/centros_salud_siap.json,Centros de salud,json,96671,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_pct_privados_siae.csv,Partos por cesárea (hospitales privados fuera del SNS),csv,51454,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_pct_privados_siae.json,Partos por cesárea (hospitales privados fuera del SNS),json,66782,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_pct_sns_siae.csv,Partos por cesárea (hospitales del SNS),csv,52857,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_pct_sns_siae.json,Partos por cesárea (hospitales del SNS),json,68924,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_pct_todos_siae.csv,Partos por cesárea (todos los hospitales),csv,53986,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_pct_todos_siae.json,Partos por cesárea (todos los hospitales),json,68782,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_privados_siae.csv,"Partos por cesárea (hospitales privados fuera del SNS, número)",csv,50030,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_privados_siae.json,"Partos por cesárea (hospitales privados fuera del SNS, número)",json,65448,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_sns_siae.csv,"Partos por cesárea (hospitales del SNS, número)",csv,51452,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_sns_siae.json,"Partos por cesárea (hospitales del SNS, número)",json,67489,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_todos_siae.csv,"Partos por cesárea (todos los hospitales, número)",csv,52634,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cesareas_todos_siae.json,"Partos por cesárea (todos los hospitales, número)",json,67400,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cita_primaria_48h_barometro.csv,"Personas que consiguen cita con su médico de familia en 24 o 48 horas, con número de respuestas",csv,26599,2026-12-08,sanidad,cis-barometro-sanitario
+datos/indicadores/cita_primaria_48h_barometro.json,"Personas que consiguen cita con su médico de familia en 24 o 48 horas, con número de respuestas",json,25515,2026-12-08,sanidad,cis-barometro-sanitario
+datos/indicadores/cita_primaria_48h_inclasns.csv,Personas que consiguen cita con su médico de familia en 24 o 48 horas,csv,33738,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/cita_primaria_48h_inclasns.json,Personas que consiguen cita con su médico de familia en 24 o 48 horas,json,36094,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/cma_pct_sns_siae.csv,"Cirugía mayor ambulatoria, sin ingreso (hospitales del SNS)",csv,51454,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cma_pct_sns_siae.json,"Cirugía mayor ambulatoria, sin ingreso (hospitales del SNS)",json,68003,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cma_pct_todos_siae.csv,"Cirugía mayor ambulatoria, sin ingreso (todos los hospitales)",csv,52587,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/cma_pct_todos_siae.json,"Cirugía mayor ambulatoria, sin ingreso (todos los hospitales)",json,67869,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/compras_farmacia_hospital_sns_siae.csv,Compras de farmacia de los hospitales (hospitales del SNS),csv,53190,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/compras_farmacia_hospital_sns_siae.json,Compras de farmacia de los hospitales (hospitales del SNS),json,74306,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/compras_farmacia_hospital_todos_siae.csv,Compras de farmacia de los hospitales (todos los hospitales),csv,54338,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/compras_farmacia_hospital_todos_siae.json,Compras de farmacia de los hospitales (todos los hospitales),json,74183,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_1000_sns_siae.csv,Consultas de especialista en el hospital por 1.000 habitantes (hospitales del SNS),csv,54283,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_1000_sns_siae.json,Consultas de especialista en el hospital por 1.000 habitantes (hospitales del SNS),json,70711,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_1000_todos_siae.csv,Consultas de especialista en el hospital por 1.000 habitantes (todos los hospitales),csv,55415,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_1000_todos_siae.json,Consultas de especialista en el hospital por 1.000 habitantes (todos los hospitales),json,70572,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_domicilio_enfermeria_siap.csv,Consultas de enfermería en el domicilio,csv,79430,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_domicilio_enfermeria_siap.json,Consultas de enfermería en el domicilio,json,91701,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_domicilio_medicina_familia_siap.csv,Consultas de medicina de familia en el domicilio,csv,81475,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_domicilio_medicina_familia_siap.json,Consultas de medicina de familia en el domicilio,json,94010,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_enfermeria_primaria_inclasns.csv,Consultas de enfermería de atención primaria por persona y año (INCLASNS),csv,211165,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/consultas_enfermeria_primaria_inclasns.json,Consultas de enfermería de atención primaria por persona y año (INCLASNS),json,250981,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/consultas_enfermeria_siap.csv,Consultas de enfermería en atención primaria,csv,73122,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_enfermeria_siap.json,Consultas de enfermería en atención primaria,json,89451,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_financiacion_publica_sns_siae.csv,Consultas de especialista en el hospital con financiación pública (hospitales del SNS),csv,56324,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_financiacion_publica_sns_siae.json,Consultas de especialista en el hospital con financiación pública (hospitales del SNS),json,75428,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_financiacion_publica_todos_siae.csv,Consultas de especialista en el hospital con financiación pública (todos los hospitales),csv,57473,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_financiacion_publica_todos_siae.json,Consultas de especialista en el hospital con financiación pública (todos los hospitales),json,75306,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_financiacion_total_sns_siae.csv,"Consultas de especialista en el hospital, total de la tabla de financiación (hospitales del SNS)",csv,55755,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_financiacion_total_sns_siae.json,"Consultas de especialista en el hospital, total de la tabla de financiación (hospitales del SNS)",json,74793,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_financiacion_total_todos_siae.csv,"Consultas de especialista en el hospital, total de la tabla de financiación (todos los hospitales)",csv,56924,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_financiacion_total_todos_siae.json,"Consultas de especialista en el hospital, total de la tabla de financiación (todos los hospitales)",json,74691,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_medicas_hab_ocde.csv,Consultas médicas por habitante,csv,145487,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/consultas_medicas_hab_ocde.json,Consultas médicas por habitante,json,52418,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/consultas_medicina_familia_siap.csv,Consultas de medicina de familia en atención primaria,csv,75162,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_medicina_familia_siap.json,Consultas de medicina de familia en atención primaria,json,90486,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_medicina_primaria_inclasns.csv,Consultas al médico de atención primaria por persona y año,csv,208279,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/consultas_medicina_primaria_inclasns.json,Consultas al médico de atención primaria por persona y año,json,247912,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/consultas_no_presenciales_enfermeria_siap.csv,Consultas no presenciales de enfermería,csv,26429,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_no_presenciales_enfermeria_siap.json,Consultas no presenciales de enfermería,json,33369,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_no_presenciales_medicina_familia_siap.csv,Consultas no presenciales de medicina de familia,csv,27178,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_no_presenciales_medicina_familia_siap.json,Consultas no presenciales de medicina de familia,json,34050,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_no_presenciales_pediatria_siap.csv,Consultas no presenciales de pediatría,csv,26302,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_no_presenciales_pediatria_siap.json,Consultas no presenciales de pediatría,json,33055,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_pediatria_siap.csv,Consultas de pediatría en atención primaria,csv,72413,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_pediatria_siap.json,Consultas de pediatría en atención primaria,json,87852,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_sns_siae.csv,Consultas de especialista en el hospital (hospitales del SNS),csv,52891,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_sns_siae.json,Consultas de especialista en el hospital (hospitales del SNS),json,69053,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_telematicas_sns_siae.csv,Consultas telemáticas (hospitales del SNS),csv,15079,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_telematicas_sns_siae.json,Consultas telemáticas (hospitales del SNS),json,22441,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_telematicas_todos_siae.csv,Consultas telemáticas (todos los hospitales),csv,15401,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_telematicas_todos_siae.json,Consultas telemáticas (todos los hospitales),json,21952,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_todos_siae.csv,Consultas de especialista en el hospital (todos los hospitales),csv,54060,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultas_todos_siae.json,Consultas de especialista en el hospital (todos los hospitales),json,68951,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/consultorios_locales_siap.csv,Consultorios locales,csv,65419,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/consultorios_locales_siap.json,Consultorios locales,json,99957,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/coste_medio_hospital_publico_grd.csv,Coste medio estimado de una hospitalización en hospitales públicos,csv,368009,2026-12-09,sanidad,sanidad-aviso-legal
+datos/indicadores/coste_medio_hospital_publico_grd.json,Coste medio estimado de una hospitalización en hospitales públicos,json,396299,2026-12-09,sanidad,sanidad-aviso-legal
+datos/indicadores/demandas_112_061_1000_inclasns.csv,"Llamadas y avisos sanitarios al 112 y al 061, por 1.000 personas asignadas",csv,58085,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/demandas_112_061_1000_inclasns.json,"Llamadas y avisos sanitarios al 112 y al 061, por 1.000 personas asignadas",json,73120,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/enfermeras_ejercicio_1000_ocde.csv,Enfermeras en ejercicio,csv,592545,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/enfermeras_ejercicio_1000_ocde.json,Enfermeras en ejercicio,json,213599,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/enfermeria_112_061_plazas_siap.csv,Plazas de enfermería en los servicios de urgencias y emergencias 112/061,csv,65297,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/enfermeria_112_061_plazas_siap.json,Plazas de enfermería en los servicios de urgencias y emergencias 112/061,json,66704,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/enfermeria_especializada_1000_inclasns.csv,Enfermería de atención especializada por 1.000 habitantes (centros públicos y privados),csv,124866,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/enfermeria_especializada_1000_inclasns.json,Enfermería de atención especializada por 1.000 habitantes (centros públicos y privados),json,149169,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/enfermeria_especializada_sns_pct_inclasns.csv,Parte de la enfermería de atención especializada que trabaja en centros del SNS,csv,126404,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/enfermeria_especializada_sns_pct_inclasns.json,Parte de la enfermería de atención especializada que trabaja en centros del SNS,json,150620,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/enfermeria_hospital_sns_siae.csv,Enfermería de los hospitales del SNS (personas),csv,60126,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/enfermeria_hospital_sns_siae.json,Enfermería de los hospitales del SNS (personas),json,70888,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/enfermeria_hospital_todos_siae.csv,Enfermería de todos los hospitales (personas),csv,52146,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/enfermeria_hospital_todos_siae.json,Enfermería de todos los hospitales (personas),json,71123,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/enfermeria_plazas_siap.csv,Plazas de enfermería en los equipos de atención primaria,csv,93191,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/enfermeria_plazas_siap.json,Plazas de enfermería en los equipos de atención primaria,json,99205,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/enfermeria_primaria_1000_inclasns.csv,Enfermería de atención primaria por 1.000 personas asignadas,csv,92621,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/enfermeria_primaria_1000_inclasns.json,Enfermería de atención primaria por 1.000 personas asignadas,json,111399,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/equipos_pet_millon_sns_siae.csv,Equipos de PET por millón de habitantes (hospitales del SNS),csv,50844,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_pet_millon_sns_siae.json,Equipos de PET por millón de habitantes (hospitales del SNS),json,71545,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_pet_millon_todos_siae.csv,Equipos de PET por millón de habitantes (todos los hospitales),csv,52033,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_pet_millon_todos_siae.json,Equipos de PET por millón de habitantes (todos los hospitales),json,71400,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_rm_millon_sns_siae.csv,Equipos de resonancia magnética por millón de habitantes (hospitales del SNS),csv,50657,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_rm_millon_sns_siae.json,Equipos de resonancia magnética por millón de habitantes (hospitales del SNS),json,70977,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_rm_millon_todos_siae.csv,Equipos de resonancia magnética por millón de habitantes (todos los hospitales),csv,51969,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_rm_millon_todos_siae.json,Equipos de resonancia magnética por millón de habitantes (todos los hospitales),json,70803,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_tac_millon_sns_siae.csv,Equipos de TAC por millón de habitantes (hospitales del SNS),csv,51122,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_tac_millon_sns_siae.json,Equipos de TAC por millón de habitantes (hospitales del SNS),json,70946,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_tac_millon_todos_siae.csv,Equipos de TAC por millón de habitantes (todos los hospitales),csv,52279,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/equipos_tac_millon_todos_siae.json,Equipos de TAC por millón de habitantes (todos los hospitales),json,70832,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/espera_cadera_mediana_ocde.csv,Espera para una prótesis de cadera,csv,181017,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/espera_cadera_mediana_ocde.json,Espera para una prótesis de cadera,json,61622,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/espera_cataratas_mediana_ocde.csv,Espera para operarse de cataratas,csv,178743,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/espera_cataratas_mediana_ocde.json,Espera para operarse de cataratas,json,61481,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/espera_colecistectomia_dias_inclasns.csv,Espera para operarse de la vesícula (colecistectomía),csv,57187,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_colecistectomia_dias_inclasns.json,Espera para operarse de la vesícula (colecistectomía),json,70166,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_consulta_especialista_dias_inclasns.csv,Espera para una primera consulta con el especialista,csv,57945,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_consulta_especialista_dias_inclasns.json,Espera para una primera consulta con el especialista,json,71836,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_consulta_mas_2_meses_pct_inclasns.csv,Personas que esperan más de 60 días la primera consulta con el especialista,csv,59613,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_consulta_mas_2_meses_pct_inclasns.json,Personas que esperan más de 60 días la primera consulta con el especialista,json,73038,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_histerectomia_dias_inclasns.csv,Espera para operarse del útero (histerectomía),csv,36550,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_histerectomia_dias_inclasns.json,Espera para operarse del útero (histerectomía),json,46125,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_medico_familia_dias_barometro.csv,"Días de espera para el médico de familia, entre quienes esperaron más de un día",csv,27483,2026-12-08,sanidad,cis-barometro-sanitario
+datos/indicadores/espera_medico_familia_dias_barometro.json,"Días de espera para el médico de familia, entre quienes esperaron más de un día",json,26526,2026-12-08,sanidad,cis-barometro-sanitario
+datos/indicadores/espera_medico_familia_mas_un_dia_barometro.csv,Personas que esperaron más de un día porque no había cita antes,csv,28117,2026-12-08,sanidad,cis-barometro-sanitario
+datos/indicadores/espera_medico_familia_mas_un_dia_barometro.json,Personas que esperaron más de un día porque no había cita antes,json,26785,2026-12-08,sanidad,cis-barometro-sanitario
+datos/indicadores/espera_operacion_dias_inclasns.csv,Espera para una operación no urgente,csv,57157,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_operacion_dias_inclasns.json,Espera para una operación no urgente,json,71134,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_operacion_mas_6_meses_pct_inclasns.csv,Personas que llevan más de seis meses esperando una operación no urgente,csv,56707,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_operacion_mas_6_meses_pct_inclasns.json,Personas que llevan más de seis meses esperando una operación no urgente,json,69416,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_protesis_rodilla_dias_inclasns.csv,Espera para una prótesis de rodilla,csv,37587,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_protesis_rodilla_dias_inclasns.json,Espera para una prótesis de rodilla,json,47338,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/espera_rodilla_mediana_ocde.csv,Espera para una prótesis de rodilla,csv,180557,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/espera_rodilla_mediana_ocde.json,Espera para una prótesis de rodilla,json,61661,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/esperanza_vida_65_ine.csv,Esperanza de vida a los 65 años,csv,372638,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/esperanza_vida_65_ine.json,Esperanza de vida a los 65 años,json,705008,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/esperanza_vida_nacer_ine.csv,Esperanza de vida al nacer,csv,381845,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/esperanza_vida_nacer_ine.json,Esperanza de vida al nacer,json,714367,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/esperanza_vida_nacer_ocde.csv,Esperanza de vida al nacer,csv,4489705,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/esperanza_vida_nacer_ocde.json,Esperanza de vida al nacer,json,1567428,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/estancia_media_agudos_1997_sns_siae.csv,"Estancia media, serie desde 1997 (hospitales de agudos del SNS)",csv,127766,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancia_media_agudos_1997_sns_siae.json,"Estancia media, serie desde 1997 (hospitales de agudos del SNS)",json,134669,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancia_media_agudos_1997_todos_siae.csv,"Estancia media, serie desde 1997 (todos los hospitales de agudos)",csv,129900,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancia_media_agudos_1997_todos_siae.json,"Estancia media, serie desde 1997 (todos los hospitales de agudos)",json,135130,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancia_media_agudos_sns_inclasns.csv,Estancia media en los hospitales de agudos del SNS (INCLASNS),csv,65198,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/estancia_media_agudos_sns_inclasns.json,Estancia media en los hospitales de agudos del SNS (INCLASNS),json,78984,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/estancia_media_agudos_sns_siae.csv,Estancia media (hospitales de agudos del SNS),csv,57422,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancia_media_agudos_sns_siae.json,Estancia media (hospitales de agudos del SNS),json,72091,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancia_media_agudos_todos_siae.csv,Estancia media (todos los hospitales de agudos),csv,58558,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancia_media_agudos_todos_siae.json,Estancia media (todos los hospitales de agudos),json,72048,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancia_media_hospital_publico_grd.csv,Días que dura de media una hospitalización en hospitales públicos,csv,368134,2026-12-09,sanidad,sanidad-aviso-legal
+datos/indicadores/estancia_media_hospital_publico_grd.json,Días que dura de media una hospitalización en hospitales públicos,json,395084,2026-12-09,sanidad,sanidad-aviso-legal
+datos/indicadores/estancias_sns_siae.csv,Estancias de hospitalización (hospitales del SNS),csv,54765,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancias_sns_siae.json,Estancias de hospitalización (hospitales del SNS),json,68755,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancias_todos_siae.csv,Estancias de hospitalización (todos los hospitales),csv,55921,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estancias_todos_siae.json,Estancias de hospitalización (todos los hospitales),json,68642,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estudios_rm_1000_sns_siae.csv,Estudios de resonancia magnética por 1.000 habitantes (hospitales del SNS),csv,54342,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estudios_rm_1000_sns_siae.json,Estudios de resonancia magnética por 1.000 habitantes (hospitales del SNS),json,71010,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estudios_rm_1000_todos_siae.csv,Estudios de resonancia magnética por 1.000 habitantes (todos los hospitales),csv,55470,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estudios_rm_1000_todos_siae.json,Estudios de resonancia magnética por 1.000 habitantes (todos los hospitales),json,70712,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estudios_tac_1000_sns_siae.csv,Estudios de TAC por 1.000 habitantes (hospitales del SNS),csv,54646,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estudios_tac_1000_sns_siae.json,Estudios de TAC por 1.000 habitantes (hospitales del SNS),json,70767,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estudios_tac_1000_todos_siae.csv,Estudios de TAC por 1.000 habitantes (todos los hospitales),csv,55848,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/estudios_tac_1000_todos_siae.json,Estudios de TAC por 1.000 habitantes (todos los hospitales),json,70698,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/fisioterapia_plazas_siap.csv,Plazas de fisioterapia en atención primaria,csv,23541,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/fisioterapia_plazas_siap.json,Plazas de fisioterapia en atención primaria,json,37434,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/frecuentacion_enfermeria_siap.csv,Consultas de enfermería por persona y año,csv,73347,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/frecuentacion_enfermeria_siap.json,Consultas de enfermería por persona y año,json,90091,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/frecuentacion_medicina_familia_siap.csv,Consultas de medicina de familia por persona y año,csv,75335,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/frecuentacion_medicina_familia_siap.json,Consultas de medicina de familia por persona y año,json,90965,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/frecuentacion_pediatria_siap.csv,Consultas de pediatría por persona y año,csv,72891,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/frecuentacion_pediatria_siap.json,Consultas de pediatría por persona y año,json,88830,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_ambulatorio_pct_ocde.csv,Parte del gasto sanitario que va a proveedores ambulatorios,csv,723003,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_ambulatorio_pct_ocde.json,Parte del gasto sanitario que va a proveedores ambulatorios,json,236297,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_bolsillo_pct_ocde.csv,Parte del gasto sanitario que pagan los hogares de su bolsillo,csv,977031,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_bolsillo_pct_ocde.json,Parte del gasto sanitario que pagan los hogares de su bolsillo,json,314945,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_capital_egsp.csv,Gasto sanitario público en inversiones,csv,111221,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_capital_egsp.json,Gasto sanitario público en inversiones,json,110283,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_capital_fijo_egsp.csv,Gasto sanitario público en consumo de capital fijo (amortizaciones contabilizadas),csv,111109,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_capital_fijo_egsp.json,Gasto sanitario público en consumo de capital fijo (amortizaciones contabilizadas),json,110611,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_capital_fijo_pct_egsp.csv,Parte del gasto sanitario público que va a consumo de capital fijo (amortizaciones contabilizadas),csv,114864,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_capital_fijo_pct_egsp.json,Parte del gasto sanitario público que va a consumo de capital fijo (amortizaciones contabilizadas),json,114421,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_capital_pct_egsp.csv,Parte del gasto sanitario público que va a inversiones,csv,114404,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_capital_pct_egsp.json,Parte del gasto sanitario público que va a inversiones,json,113548,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_conciertos_egsp.csv,Gasto sanitario público en conciertos,csv,112373,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_conciertos_egsp.json,Gasto sanitario público en conciertos,json,111896,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_conciertos_pct_egsp.csv,Parte del gasto sanitario público que va a conciertos,csv,115426,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_conciertos_pct_egsp.json,Parte del gasto sanitario público que va a conciertos,json,115029,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_conciertos_pct_inclasns.csv,Parte del gasto sanitario público que va a conciertos con centros privados,csv,84625,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/gasto_conciertos_pct_inclasns.json,Parte del gasto sanitario público que va a conciertos con centros privados,json,102841,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/gasto_consumo_intermedio_egsp.csv,Gasto sanitario público en compras de bienes y servicios,csv,116445,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_consumo_intermedio_egsp.json,Gasto sanitario público en compras de bienes y servicios,json,115512,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_consumo_intermedio_pct_egsp.csv,Parte del gasto sanitario público que va a compras de bienes y servicios,csv,118970,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_consumo_intermedio_pct_egsp.json,Parte del gasto sanitario público que va a compras de bienes y servicios,json,118117,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_corriente_hab_ppa_ocde.csv,Gasto sanitario por habitante,csv,1231072,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_corriente_hab_ppa_ocde.json,Gasto sanitario por habitante,json,404246,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_corriente_pib_ocde.csv,Gasto sanitario sobre el PIB,csv,1247404,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_corriente_pib_ocde.json,Gasto sanitario sobre el PIB,json,401607,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_farmacia_pct_egsp.csv,Parte del gasto sanitario público que va a recetas de farmacia,csv,114833,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_farmacia_pct_egsp.json,Parte del gasto sanitario público que va a recetas de farmacia,json,112623,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hogares_sanidad_persona_inclasns.csv,Gasto de los hogares en sanidad por persona,csv,79221,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/gasto_hogares_sanidad_persona_inclasns.json,Gasto de los hogares en sanidad por persona,json,96213,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/gasto_hogares_sanidad_persona_ine.csv,"Gasto de los hogares en sanidad por persona, serie homogénea del INE",csv,32657,2026-12-17,ine,ine-cc-by-4.0
+datos/indicadores/gasto_hogares_sanidad_persona_ine.json,"Gasto de los hogares en sanidad por persona, serie homogénea del INE",json,56018,2026-12-17,ine,ine-cc-by-4.0
+datos/indicadores/gasto_hospital_hab_sns_siae.csv,Gasto de los hospitales por habitante (hospitales del SNS),csv,50405,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_hab_sns_siae.json,Gasto de los hospitales por habitante (hospitales del SNS),json,71334,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_hab_todos_siae.csv,Gasto de los hospitales por habitante (todos los hospitales),csv,51590,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_hab_todos_siae.json,Gasto de los hospitales por habitante (todos los hospitales),json,71248,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_personal_sns_siae.csv,Gasto en personal de los hospitales (hospitales del SNS),csv,52755,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_personal_sns_siae.json,Gasto en personal de los hospitales (hospitales del SNS),json,73598,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_personal_todos_siae.csv,Gasto en personal de los hospitales (todos los hospitales),csv,53902,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_personal_todos_siae.json,Gasto en personal de los hospitales (todos los hospitales),json,73474,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_sns_siae.csv,Gasto de los hospitales (hospitales del SNS),csv,50260,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_sns_siae.json,Gasto de los hospitales (hospitales del SNS),json,71026,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_todos_siae.csv,Gasto de los hospitales (todos los hospitales),csv,51413,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospital_todos_siae.json,Gasto de los hospitales (todos los hospitales),json,70908,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospitalaria_pct_egsp.csv,Parte del gasto sanitario público que va a hospitales y especialistas,csv,116255,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospitalaria_pct_egsp.json,Parte del gasto sanitario público que va a hospitales y especialistas,json,114097,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_hospitales_pct_ocde.csv,Parte del gasto sanitario que va a hospitales,csv,733548,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_hospitales_pct_ocde.json,Parte del gasto sanitario que va a hospitales,json,238885,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_minoristas_pct_ocde.csv,Parte del gasto sanitario que va a farmacias y otros minoristas,csv,736298,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_minoristas_pct_ocde.json,Parte del gasto sanitario que va a farmacias y otros minoristas,json,239677,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_personal_egsp.csv,Gasto sanitario público en personal,csv,112162,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_personal_egsp.json,Gasto sanitario público en personal,json,111479,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_personal_pct_egsp.csv,Parte del gasto sanitario público que va a personal,csv,114669,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_personal_pct_egsp.json,Parte del gasto sanitario público que va a personal,json,114066,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_personal_pct_inclasns.csv,Parte del gasto sanitario público que va a pagar al personal,csv,83883,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/gasto_personal_pct_inclasns.json,Parte del gasto sanitario público que va a pagar al personal,json,101968,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/gasto_primaria_pct_egsp.csv,Parte del gasto sanitario público que va a atención primaria,csv,114895,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_primaria_pct_egsp.json,Parte del gasto sanitario público que va a atención primaria,json,112940,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_hab_egsp.csv,Gasto sanitario público por habitante,csv,114419,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_hab_egsp.json,Gasto sanitario público por habitante,json,112806,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_pct_ocde.csv,Parte del gasto sanitario que es pública,csv,1196447,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_publico_pct_ocde.json,Parte del gasto sanitario que es pública,json,383952,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_publico_pib_egsp.csv,Gasto sanitario público sobre el PIB de la comunidad,csv,114153,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_pib_egsp.json,Gasto sanitario público sobre el PIB de la comunidad,json,112231,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_total_egsp.csv,Gasto sanitario público de la comunidad,csv,114490,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_publico_total_egsp.json,Gasto sanitario público de la comunidad,json,112853,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_recetas_hab_inclasns.csv,Gasto público en recetas en farmacias por habitante,csv,67296,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/gasto_recetas_hab_inclasns.json,Gasto público en recetas en farmacias por habitante,json,81635,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/gasto_recetas_variacion_pct_inclasns.csv,Variación del gasto público en recetas en farmacias respecto al año anterior,csv,70456,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/gasto_recetas_variacion_pct_inclasns.json,Variación del gasto público en recetas en farmacias respecto al año anterior,json,84762,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/gasto_subsector_egsp.csv,"Gasto sanitario público consolidado de la comunidad, antes de transferencias a otros sectores",csv,112781,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_subsector_egsp.json,"Gasto sanitario público consolidado de la comunidad, antes de transferencias a otros sectores",json,112143,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_transferencias_corrientes_egsp.csv,Gasto sanitario público en transferencias corrientes,csv,118902,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_transferencias_corrientes_egsp.json,Gasto sanitario público en transferencias corrientes,json,118387,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_transferencias_corrientes_pct_egsp.csv,Parte del gasto sanitario público que va a transferencias corrientes,csv,121855,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_transferencias_corrientes_pct_egsp.json,Parte del gasto sanitario público que va a transferencias corrientes,json,121420,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/gasto_voluntario_pct_ocde.csv,Parte del gasto sanitario que pagan los seguros voluntarios,csv,909471,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/gasto_voluntario_pct_ocde.json,Parte del gasto sanitario que pagan los seguros voluntarios,json,294851,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/genericos_envases_pct_inclasns.csv,Envases de medicamentos genéricos sobre el total de las recetas,csv,68449,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/genericos_envases_pct_inclasns.json,Envases de medicamentos genéricos sobre el total de las recetas,json,82686,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/hospitales_sns_siae.csv,Hospitales (hospitales del SNS),csv,48021,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/hospitales_sns_siae.json,Hospitales (hospitales del SNS),json,67777,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/hospitales_todos_siae.csv,Hospitales (todos los hospitales),csv,49178,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/hospitales_todos_siae.json,Hospitales (todos los hospitales),json,67413,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/hospitalizacion_domicilio_episodios_sns_siae.csv,Pacientes de hospitalización a domicilio (hospitales del SNS),csv,64355,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/hospitalizacion_domicilio_episodios_sns_siae.json,Pacientes de hospitalización a domicilio (hospitales del SNS),json,76343,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/hospitalizacion_domicilio_episodios_todos_siae.csv,Pacientes de hospitalización a domicilio (todos los hospitales),csv,65513,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/hospitalizacion_domicilio_episodios_todos_siae.json,Pacientes de hospitalización a domicilio (todos los hospitales),json,76261,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/indice_envejecimiento_ine.csv,Índice de envejecimiento,csv,131387,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/indice_envejecimiento_ine.json,Índice de envejecimiento,json,245452,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/intervenciones_1000_sns_siae.csv,Intervenciones quirúrgicas por 1.000 habitantes (hospitales del SNS),csv,54870,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_1000_sns_siae.json,Intervenciones quirúrgicas por 1.000 habitantes (hospitales del SNS),json,72835,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_1000_todos_siae.csv,Intervenciones quirúrgicas por 1.000 habitantes (todos los hospitales),csv,56134,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_1000_todos_siae.json,Intervenciones quirúrgicas por 1.000 habitantes (todos los hospitales),json,72992,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_agudos_1997_sns_siae.csv,"Intervenciones quirúrgicas, serie desde 1997 (hospitales de agudos del SNS)",csv,124373,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_agudos_1997_sns_siae.json,"Intervenciones quirúrgicas, serie desde 1997 (hospitales de agudos del SNS)",json,135432,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_agudos_1997_todos_siae.csv,"Intervenciones quirúrgicas, serie desde 1997 (todos los hospitales de agudos)",csv,126612,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_agudos_1997_todos_siae.json,"Intervenciones quirúrgicas, serie desde 1997 (todos los hospitales de agudos)",json,136178,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_financiacion_publica_sns_siae.csv,Intervenciones de cirugía mayor ambulatoria con financiación pública (hospitales del SNS),csv,58394,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_financiacion_publica_sns_siae.json,Intervenciones de cirugía mayor ambulatoria con financiación pública (hospitales del SNS),json,78082,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_financiacion_publica_todos_siae.csv,Intervenciones de cirugía mayor ambulatoria con financiación pública (todos los hospitales),csv,59542,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_financiacion_publica_todos_siae.json,Intervenciones de cirugía mayor ambulatoria con financiación pública (todos los hospitales),json,77858,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_financiacion_total_sns_siae.csv,"Intervenciones de cirugía mayor ambulatoria, total de la tabla de financiación (hospitales del SNS)",csv,57819,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_financiacion_total_sns_siae.json,"Intervenciones de cirugía mayor ambulatoria, total de la tabla de financiación (hospitales del SNS)",json,77407,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_financiacion_total_todos_siae.csv,"Intervenciones de cirugía mayor ambulatoria, total de la tabla de financiación (todos los hospitales)",csv,58984,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_financiacion_total_todos_siae.json,"Intervenciones de cirugía mayor ambulatoria, total de la tabla de financiación (todos los hospitales)",json,77305,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_sns_siae.csv,Intervenciones de cirugía mayor ambulatoria (hospitales del SNS),csv,54684,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_sns_siae.json,Intervenciones de cirugía mayor ambulatoria (hospitales del SNS),json,71524,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_todos_siae.csv,Intervenciones de cirugía mayor ambulatoria (todos los hospitales),csv,55849,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_cma_todos_siae.json,Intervenciones de cirugía mayor ambulatoria (todos los hospitales),json,71422,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_con_ingreso_sns_siae.csv,Intervenciones quirúrgicas con ingreso (hospitales del SNS),csv,56948,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_con_ingreso_sns_siae.json,Intervenciones quirúrgicas con ingreso (hospitales del SNS),json,73437,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_con_ingreso_todos_siae.csv,Intervenciones quirúrgicas con ingreso (todos los hospitales),csv,58136,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_con_ingreso_todos_siae.json,Intervenciones quirúrgicas con ingreso (todos los hospitales),json,73357,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_menores_sns_siae.csv,Pequeñas intervenciones sin ingreso (hospitales del SNS),csv,55815,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_menores_sns_siae.json,Pequeñas intervenciones sin ingreso (hospitales del SNS),json,73861,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_menores_todos_siae.csv,Pequeñas intervenciones sin ingreso (todos los hospitales),csv,57012,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_menores_todos_siae.json,Pequeñas intervenciones sin ingreso (todos los hospitales),json,73854,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_sns_siae.csv,Intervenciones quirúrgicas (hospitales del SNS),csv,53614,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_sns_siae.json,Intervenciones quirúrgicas (hospitales del SNS),json,71151,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_todos_siae.csv,Intervenciones quirúrgicas (todos los hospitales),csv,54822,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/intervenciones_todos_siae.json,Intervenciones quirúrgicas (todos los hospitales),json,71088,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/matronas_plazas_siap.csv,Plazas de matrona en atención primaria,csv,22123,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/matronas_plazas_siap.json,Plazas de matrona en atención primaria,json,35230,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.csv,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,csv,68106,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/medicamento_no_tomado_coste_pct_inclasns.json,Personas que dejaron de tomar un medicamento recetado por no poder pagarlo,json,70121,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/medicos_112_061_plazas_siap.csv,Plazas de médico en los servicios de urgencias y emergencias 112/061,csv,64496,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_112_061_plazas_siap.json,Plazas de médico en los servicios de urgencias y emergencias 112/061,json,65882,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_eap_plazas_siap.csv,Plazas de médico en los equipos de atención primaria (familia y pediatría),csv,93628,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_eap_plazas_siap.json,Plazas de médico en los equipos de atención primaria (familia y pediatría),json,99516,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_ejercicio_1000_ocde.csv,Médicos en ejercicio,csv,860243,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/medicos_ejercicio_1000_ocde.json,Médicos en ejercicio,json,304547,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/medicos_especializada_1000_inclasns.csv,Médicos de atención especializada por 1.000 habitantes (centros públicos y privados),csv,123081,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/medicos_especializada_1000_inclasns.json,Médicos de atención especializada por 1.000 habitantes (centros públicos y privados),json,147209,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/medicos_especializada_sns_pct_inclasns.csv,Parte de los médicos de atención especializada que trabaja en centros del SNS,csv,120263,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/medicos_especializada_sns_pct_inclasns.json,Parte de los médicos de atención especializada que trabaja en centros del SNS,json,143757,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/medicos_familia_plazas_siap.csv,Plazas de medicina de familia en atención primaria,csv,96480,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_familia_plazas_siap.json,Plazas de medicina de familia en atención primaria,json,101802,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_generalistas_1000_ocde.csv,Médicos generalistas,csv,709480,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/medicos_generalistas_1000_ocde.json,Médicos generalistas,json,244086,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/medicos_hospital_sns_siae.csv,Médicos de los hospitales del SNS (personas),csv,59182,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_hospital_sns_siae.json,Médicos de los hospitales del SNS (personas),json,69685,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_hospital_todos_siae.csv,Médicos de todos los hospitales (personas),csv,51210,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_hospital_todos_siae.json,Médicos de todos los hospitales (personas),json,70221,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/medicos_primaria_1000_inclasns.csv,Médicos de atención primaria por 1.000 personas asignadas,csv,87144,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/medicos_primaria_1000_inclasns.json,Médicos de atención primaria por 1.000 personas asignadas,json,105234,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mir_hospital_sns_siae.csv,Médicos residentes (MIR) de los hospitales del SNS (personas),csv,57866,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/mir_hospital_sns_siae.json,Médicos residentes (MIR) de los hospitales del SNS (personas),json,68371,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/mir_hospital_todos_siae.csv,Médicos residentes (MIR) de todos los hospitales (personas),csv,49891,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/mir_hospital_todos_siae.json,Médicos residentes (MIR) de todos los hospitales (personas),json,68722,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/mortalidad_ajustada_eurostat.csv,"Mortalidad por todas las causas, ajustada por edad",csv,188318,2026-12-07,eurostat,eurostat-reutilizacion
+datos/indicadores/mortalidad_ajustada_eurostat.json,"Mortalidad por todas las causas, ajustada por edad",json,163845,2026-12-07,eurostat,eurostat-reutilizacion
+datos/indicadores/mortalidad_infantil_ine.csv,Mortalidad infantil,csv,377295,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/mortalidad_infantil_ine.json,Mortalidad infantil,json,709602,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/mortalidad_infantil_ocde.csv,Mortalidad infantil,csv,1628787,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/mortalidad_infantil_ocde.json,Mortalidad infantil,json,545549,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/mortalidad_prematura_cancer_inclasns.csv,Mortalidad prematura por cáncer,csv,466955,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_cancer_inclasns.json,Mortalidad prematura por cáncer,json,545932,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_cardiopatia_inclasns.csv,Mortalidad prematura por cardiopatía isquémica,csv,470404,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_cardiopatia_inclasns.json,Mortalidad prematura por cardiopatía isquémica,json,550222,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_cerebrovascular_inclasns.csv,Mortalidad prematura por enfermedad cerebrovascular,csv,478799,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_cerebrovascular_inclasns.json,Mortalidad prematura por enfermedad cerebrovascular,json,558633,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_diabetes_inclasns.csv,Mortalidad prematura por diabetes mellitus,csv,464649,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_diabetes_inclasns.json,Mortalidad prematura por diabetes mellitus,json,544350,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_epoc_inclasns.csv,Mortalidad prematura por EPOC,csv,455791,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prematura_epoc_inclasns.json,Mortalidad prematura por EPOC,json,535532,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/mortalidad_prevenible_ocde.csv,Mortalidad prevenible,csv,1763000,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/mortalidad_prevenible_ocde.json,Mortalidad prevenible,json,597113,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/mortalidad_tratable_ocde.csv,Mortalidad tratable,csv,1756771,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/mortalidad_tratable_ocde.json,Mortalidad tratable,json,590793,2026-12-07,ocde,ocde-condiciones
+datos/indicadores/ocupacion_camas_agudos_pct_sns_siae.csv,Ocupación de las camas (hospitales de agudos del SNS),csv,59127,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/ocupacion_camas_agudos_pct_sns_siae.json,Ocupación de las camas (hospitales de agudos del SNS),json,72964,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/ocupacion_camas_agudos_pct_todos_siae.csv,Ocupación de las camas (todos los hospitales de agudos),csv,60254,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/ocupacion_camas_agudos_pct_todos_siae.json,Ocupación de las camas (todos los hospitales de agudos),json,73092,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/pacientes_espera_consulta_1000_inclasns.csv,"Personas en lista de espera para una primera consulta con el especialista, por 1.000 personas con tarjeta sanitaria",csv,60968,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/pacientes_espera_consulta_1000_inclasns.json,"Personas en lista de espera para una primera consulta con el especialista, por 1.000 personas con tarjeta sanitaria",json,74101,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/pacientes_espera_operacion_1000_inclasns.csv,"Personas en lista de espera para una operación no urgente, por 1.000 personas con tarjeta sanitaria",csv,61107,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/pacientes_espera_operacion_1000_inclasns.json,"Personas en lista de espera para una operación no urgente, por 1.000 personas con tarjeta sanitaria",json,74665,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/partos_privados_siae.csv,Partos (hospitales privados fuera del SNS),csv,49628,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/partos_privados_siae.json,Partos (hospitales privados fuera del SNS),json,65061,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/partos_sns_siae.csv,Partos (hospitales del SNS),csv,51074,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/partos_sns_siae.json,Partos (hospitales del SNS),json,67101,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/partos_todos_siae.csv,Partos (todos los hospitales),csv,52234,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/partos_todos_siae.json,Partos (todos los hospitales),json,66990,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/pediatria_plazas_siap.csv,Plazas de pediatría en los equipos de atención primaria,csv,92523,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/pediatria_plazas_siap.json,Plazas de pediatría en los equipos de atención primaria,json,98075,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/personal_total_sns_siae.csv,Personal de los hospitales del SNS (personas),csv,58851,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/personal_total_sns_siae.json,Personal de los hospitales del SNS (personas),json,69388,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/personal_total_todos_siae.csv,"Personal de los hospitales (todos los hospitales, personas)",csv,50868,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/personal_total_todos_siae.json,"Personal de los hospitales (todos los hospitales, personas)",json,69557,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/personas_por_enfermera_siap.csv,Personas asignadas por cada enfermera,csv,95465,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/personas_por_enfermera_siap.json,Personas asignadas por cada enfermera,json,101538,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/personas_por_medico_familia_siap.csv,Personas asignadas por cada médico de familia,csv,97526,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/personas_por_medico_familia_siap.json,Personas asignadas por cada médico de familia,json,103037,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/personas_por_pediatra_siap.csv,Personas asignadas por cada pediatra,csv,94819,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/personas_por_pediatra_siap.json,Personas asignadas por cada pediatra,json,100687,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/peso_medio_hospital_publico_grd.csv,Complejidad media de las hospitalizaciones en hospitales públicos (peso medio),csv,368033,2026-12-09,sanidad,sanidad-aviso-legal
+datos/indicadores/peso_medio_hospital_publico_grd.json,Complejidad media de las hospitalizaciones en hospitales públicos (peso medio),json,395748,2026-12-09,sanidad,sanidad-aviso-legal
+datos/indicadores/pib_hab_ine.csv,PIB por habitante,csv,58411,2026-12-16,ine,ine-cc-by-4.0
+datos/indicadores/pib_hab_ine.json,PIB por habitante,json,117317,2026-12-16,ine,ine-cc-by-4.0
+datos/indicadores/poblacion_1_julio_ine.csv,Población residente a 1 de julio,csv,407135,2026-12-16,ine,ine-cc-by-4.0
+datos/indicadores/poblacion_1_julio_ine.json,Población residente a 1 de julio,json,766705,2026-12-16,ine,ine-cc-by-4.0
+datos/indicadores/poblacion_asignada_65_mas_siap.csv,Población de 65 años o más con tarjeta sanitaria asignada a atención primaria,csv,90933,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/poblacion_asignada_65_mas_siap.json,Población de 65 años o más con tarjeta sanitaria asignada a atención primaria,json,103783,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/poblacion_asignada_siap.csv,Población con tarjeta sanitaria asignada a atención primaria,csv,77010,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/poblacion_asignada_siap.json,Población con tarjeta sanitaria asignada a atención primaria,json,100578,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/poblacion_mayor_pct_ine.csv,Porcentaje de población de cierta edad o más,csv,1007303,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/poblacion_mayor_pct_ine.json,Porcentaje de población de cierta edad o más,json,1907748,2026-12-07,ine,ine-cc-by-4.0
+datos/indicadores/primeras_consultas_pct_sns_siae.csv,Primeras consultas sobre el total (hospitales del SNS),csv,55981,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/primeras_consultas_pct_sns_siae.json,Primeras consultas sobre el total (hospitales del SNS),json,72058,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/primeras_consultas_pct_todos_siae.csv,Primeras consultas sobre el total (todos los hospitales),csv,57132,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/primeras_consultas_pct_todos_siae.json,Primeras consultas sobre el total (todos los hospitales),json,71938,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/puestos_hospital_dia_100000_sns_siae.csv,Puestos de hospital de día por 100.000 habitantes (hospitales del SNS),csv,53742,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/puestos_hospital_dia_100000_sns_siae.json,Puestos de hospital de día por 100.000 habitantes (hospitales del SNS),json,74049,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/puestos_hospital_dia_100000_todos_siae.csv,Puestos de hospital de día por 100.000 habitantes (todos los hospitales),csv,54884,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/puestos_hospital_dia_100000_todos_siae.json,Puestos de hospital de día por 100.000 habitantes (todos los hospitales),json,73886,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/quirofanos_sns_siae.csv,Quirófanos (hospitales del SNS),csv,48220,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/quirofanos_sns_siae.json,Quirófanos (hospitales del SNS),json,67767,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/quirofanos_todos_siae.csv,Quirófanos (todos los hospitales),csv,49414,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/quirofanos_todos_siae.json,Quirófanos (todos los hospitales),json,67692,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/satisfaccion_sistema_inclasns.csv,Satisfacción con el sistema sanitario público,csv,174879,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/satisfaccion_sistema_inclasns.json,Satisfacción con el sistema sanitario público,json,173329,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/sesiones_hospital_dia_sns_siae.csv,Sesiones de hospital de día (hospitales del SNS),csv,60896,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/sesiones_hospital_dia_sns_siae.json,Sesiones de hospital de día (hospitales del SNS),json,72734,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/sesiones_hospital_dia_todos_siae.csv,Sesiones de hospital de día (todos los hospitales),csv,62025,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/sesiones_hospital_dia_todos_siae.json,Sesiones de hospital de día (todos los hospitales),json,72560,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/sin_atencion_por_coste_eurostat.csv,Personas que se quedaron sin atención médica por no poder pagarla,csv,29133,2026-12-17,eurostat,eurostat-reutilizacion
+datos/indicadores/sin_atencion_por_coste_eurostat.json,Personas que se quedaron sin atención médica por no poder pagarla,json,28591,2026-12-17,eurostat,eurostat-reutilizacion
+datos/indicadores/sin_atencion_por_lista_espera_eurostat.csv,Personas que se quedaron sin atención médica por lista de espera,csv,29010,2026-12-07,eurostat,eurostat-reutilizacion
+datos/indicadores/sin_atencion_por_lista_espera_eurostat.json,Personas que se quedaron sin atención médica por lista de espera,json,28388,2026-12-07,eurostat,eurostat-reutilizacion
+datos/indicadores/trabajo_social_plazas_siap.csv,Plazas de trabajo social en atención primaria,csv,24271,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/trabajo_social_plazas_siap.json,Plazas de trabajo social en atención primaria,json,38270,2026-12-17,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_1000_sns_siae.csv,Urgencias atendidas en el hospital por 1.000 habitantes (hospitales del SNS),csv,54008,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_1000_sns_siae.json,Urgencias atendidas en el hospital por 1.000 habitantes (hospitales del SNS),json,70736,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_1000_todos_siae.csv,Urgencias atendidas en el hospital por 1.000 habitantes (todos los hospitales),csv,55148,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_1000_todos_siae.json,Urgencias atendidas en el hospital por 1.000 habitantes (todos los hospitales),json,70875,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_financiacion_publica_sns_siae.csv,Urgencias atendidas en el hospital con financiación pública (hospitales del SNS),csv,56136,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_financiacion_publica_sns_siae.json,Urgencias atendidas en el hospital con financiación pública (hospitales del SNS),json,75609,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_financiacion_publica_todos_siae.csv,Urgencias atendidas en el hospital con financiación pública (todos los hospitales),csv,57284,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_financiacion_publica_todos_siae.json,Urgencias atendidas en el hospital con financiación pública (todos los hospitales),json,75486,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_financiacion_total_sns_siae.csv,"Urgencias atendidas en el hospital, total de la tabla de financiación (hospitales del SNS)",csv,55571,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_financiacion_total_sns_siae.json,"Urgencias atendidas en el hospital, total de la tabla de financiación (hospitales del SNS)",json,74934,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_financiacion_total_todos_siae.csv,"Urgencias atendidas en el hospital, total de la tabla de financiación (todos los hospitales)",csv,56755,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_financiacion_total_todos_siae.json,"Urgencias atendidas en el hospital, total de la tabla de financiación (todos los hospitales)",json,74603,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_hospital_1000_inclasns.csv,"Urgencias atendidas en los hospitales, por 1.000 habitantes",csv,90380,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/urgencias_hospital_1000_inclasns.json,"Urgencias atendidas en los hospitales, por 1.000 habitantes",json,110878,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/urgencias_ingresadas_pct_sns_siae.csv,Urgencias que acaban en ingreso (hospitales del SNS),csv,56539,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_ingresadas_pct_sns_siae.json,Urgencias que acaban en ingreso (hospitales del SNS),json,72872,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_ingresadas_pct_todos_siae.csv,Urgencias que acaban en ingreso (todos los hospitales),csv,57617,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_ingresadas_pct_todos_siae.json,Urgencias que acaban en ingreso (todos los hospitales),json,72679,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_primaria_1000_inclasns.csv,"Urgencias atendidas en atención primaria, por 1.000 personas asignadas",csv,41865,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/urgencias_primaria_1000_inclasns.json,"Urgencias atendidas en atención primaria, por 1.000 personas asignadas",json,54817,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/urgencias_sns_siae.csv,Urgencias atendidas en el hospital (hospitales del SNS),csv,52730,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_sns_siae.json,Urgencias atendidas en el hospital (hospitales del SNS),json,69220,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_todos_siae.csv,Urgencias atendidas en el hospital (todos los hospitales),csv,53914,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/urgencias_todos_siae.json,Urgencias atendidas en el hospital (todos los hospitales),json,68889,2026-12-11,sanidad,sanidad-aviso-legal
+datos/indicadores/valoracion_medico_familia_inclasns.csv,Valoración positiva de la atención del médico de familia,csv,63441,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/valoracion_medico_familia_inclasns.json,Valoración positiva de la atención del médico de familia,json,65386,2026-12-17,sanidad,cis-barometro-sanitario
+datos/indicadores/vida_saludable_nacer_inclasns.csv,Años de vida saludable al nacer,csv,230523,2026-12-17,sanidad,sanidad-inclasns
+datos/indicadores/vida_saludable_nacer_inclasns.json,Años de vida saludable al nacer,json,273380,2026-12-17,sanidad,sanidad-inclasns
+datos/observaciones.csv,Observaciones publicadas,csv,14650464,2026-12-17,eurostat+ine+ocde+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+ocde-condiciones+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 territorios/ES-AN.json,Andalucía,json,462574,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 territorios/ES-AR.json,Aragón,json,462494,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns
 territorios/ES-AS.json,Principado de Asturias,json,462541,2026-12-17,eurostat+ine+sanidad,eurostat-reutilizacion+ine-cc-by-4.0+cis-barometro-sanitario+sanidad-aviso-legal+sanidad-inclasns

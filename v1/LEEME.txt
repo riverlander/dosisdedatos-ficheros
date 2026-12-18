@@ -42,9 +42,29 @@ puede ser distinta a cada lado. En el Barómetro Sanitario son el intervalo al
 Wilson para los porcentajes, y media ± z · desviación típica ponderada /
 √tamaño efectivo para la media de días; z = 1,959964.
 
-Columnas nuevas como
-«muestra_efectiva» se añaden al final de la fila: lee las columnas por su
-nombre, no por su posición.
+Datos que no encajan con los de al lado: la columna «aviso_fila» va vacía o
+lleva un solo código, nunca dos:
+  fuera_de_linea  queda muy por encima o muy por debajo de los periodos de al
+                  lado (un pico o un valle). Se marca el periodo raro, no la
+                  vuelta.
+  salto           cambia de nivel frente al periodo anterior y se queda en el
+                  nivel nuevo. Se marca solo el primer periodo del nivel nuevo.
+Es posible que esos datos de origen no estén bien. Se publican tal como los da
+la fuente: el aviso no cambia ningún valor. Es una marca de Dosis de Datos; las
+marcas de la fuente van en «estado».
+Qué se marca: todo cambio que la nota del indicador da como no explicado, y
+además los que pasan el umbral fijo del indicador. El tamaño de un cambio se
+mide del valor menor al mayor, así que una bajada a la mitad cuenta igual que
+una subida al doble. En los desgloses por sexo o edad y en Ceuta y Melilla,
+donde una cifra pequeña cambia mucho, el umbral es el doble; en las tasas de
+mortalidad, también en La Rioja, Cantabria y Navarra.
+Qué no se marca: un cambio que la fuente explica (ruptura de serie en «estado»
+o nota de la fuente en «nota»), ni los de 2020 y 2021 cuando la nota del
+indicador dice que en esos años pesa la pandemia de COVID-19, salvo los que la
+nota da uno a uno como no explicados.
+
+Columnas nuevas como «muestra_efectiva» y «aviso_fila» se añaden al final de la
+fila: lee las columnas por su nombre, no por su posición.
 
 Territorios: catalogo/territorios solo lleva los que tienen datos. Por eso un
 grupo (ocde, ue27) puede verse con menos miembros de los que tiene. Hoy ue27
